@@ -55,17 +55,29 @@ It's easy to make the codegen a part of your build cycle.  Take the following `p
           </jvmArgs>
           <launchers>
             <launcher>
-              <id>codegen</id>
+              <id>java-codegen</id>
               <!-- See note #1 -->
               <mainClass>JavaPetstoreCodegen</mainClass>
               <args>
                 <!-- See note #2 -->
                 <arg>http://petstore.swagger.wordnik.com/api/api-docs.json</arg>
+                <!-- See note #3 -->
+                <arg>special-key</arg>
+              </args>
+              <jvmArgs>
+                <!-- See note #4 -->
+                <jvmArg>-DfileMap=src/test/resources/</jvmArg>
+              </jvmArgs>
+            </launcher>
+            <launcher>
+              <id>objc-codegen</id>
+              <mainClass>ObjcPetstoreCodegen</mainClass>
+              <args>
+                <arg>http://petstore.swagger.wordnik.com/api/api-docs.json</arg>
                 <arg>special-key</arg>
                 <arg></arg>
               </args>
               <jvmArgs>
-                <!-- See note #3 -->
                 <jvmArg>-DfileMap=src/test/resources/</jvmArg>
               </jvmArgs>
             </launcher>
@@ -89,7 +101,7 @@ It's easy to make the codegen a part of your build cycle.  Take the following `p
     </plugins>
   </build>
   <repositories>
-    <!-- See note #4 -->
+    <!-- See note #5 -->
     <repository>
       <id>sonatype-snapshots</id>
       <url>https://oss.sonatype.org/content/repositories/snapshots</url>
@@ -118,7 +130,17 @@ It's easy to make the codegen a part of your build cycle.  Take the following `p
 </project>
 ```
 
-Running `mvn scala-run -Dlauncher=codegen` will then cause the codegen script under `src/main/scala` named `JavaPetstoreCodegen`.
+Now to generate the java client, you simply run:
+
+`mvn scala-run -Dlauncher=java-codegen`
+
+which executes the codegen script under `src/main/scala` named `JavaPetstoreCodegen`.
+
+To generate the objective-c client, run:
+
+`mvn scala-run -Dlauncher=objc-codegen`
+
+which executes the codegen script under `src/main/scala` named `ObjcPetstoreCodegen`.
 
 Some notes:
 
@@ -130,4 +152,6 @@ Some notes:
 
 Using files for the codegen is a good idea for automating the build process without having to launch a server to provide the json.
 
-4.  If you are using a snapshot, you'll need to add the Sonatype OSS repository, as shown
+4.  If the api requires a key, put it here.
+
+5.  If you are using a snapshot, you'll need to add the Sonatype OSS repository, as shown
