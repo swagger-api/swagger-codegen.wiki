@@ -118,12 +118,16 @@ It's easy to make the codegen a part of your build cycle.  Take the following `p
 </project>
 ```
 
+Running `mvn scala-run -Dlauncher=codegen` will then cause the codegen script under `src/main/scala` named `JavaPetstoreCodegen`.
+
 Some notes:
 
 1.  `JavaPetstoreCodegen` is the codegen script, should lives under `src/main/scala`
 
 2.  This is the URL where the service is running
 
-3.  You can generate from a set of files instead of from a live server by setting the `-DfileMap` flag.  If this is the case, the URL from #2 will be used as the `basePath` of the service when generating the code
+3.  You can generate from a set of files instead of from a live server by setting the `-DfileMap` flag.  If this is the case, the URL from #2 will be used as the `basePath` of the service when generating the code.
+
+Using files for the codegen is a good idea for automating the build process without having to launch a server to provide the json.
 
 4.  If you are using a snapshot, you'll need to add the Sonatype OSS repository, as shown
