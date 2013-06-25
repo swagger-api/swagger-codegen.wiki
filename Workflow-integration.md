@@ -132,7 +132,7 @@ It's easy to make the codegen a part of your build cycle.  Take the following `p
 
 Now to generate the java client, you simply run:
 
-`mvn scala-run -Dlauncher=java-codegen`
+`mvn scala:run -Dlauncher=java-codegen`
 
 which executes the codegen script under `src/main/scala` named `JavaPetstoreCodegen`.
 
