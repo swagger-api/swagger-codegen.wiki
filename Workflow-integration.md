@@ -138,7 +138,7 @@ which executes the codegen script under `src/main/scala` named `JavaPetstoreCode
 
 To generate the objective-c client, run:
 
-`mvn scala-run -Dlauncher=objc-codegen`
+`mvn scala:run -Dlauncher=objc-codegen`
 
 which executes the codegen script under `src/main/scala` named `ObjcPetstoreCodegen`.
 
