@@ -150,7 +150,7 @@ Some notes:
 
 3.  You can generate from a set of files instead of from a live server by setting the `-DfileMap` flag.  If this is the case, the URL from #2 will be used as the `basePath` of the service when generating the code.
 
-Using files for the codegen is a good idea for automating the build process without having to launch a server to provide the json.
+    Using files for the codegen is a good idea for automating the build process without having to launch a server to provide the json.
 
 4.  If the api requires a key, put it here.
 
