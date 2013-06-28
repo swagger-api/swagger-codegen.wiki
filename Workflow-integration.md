@@ -148,10 +148,10 @@ Some notes:
 
 2.  This is the URL where the service is running
 
-3.  You can generate from a set of files instead of from a live server by setting the `-DfileMap` flag.  If this is the case, the URL from #2 will be used as the `basePath` of the service when generating the code.
+3.  If the api requires a key, put it here.
+
+4.  You can generate from a set of files instead of from a live server by setting the `-DfileMap` flag.  If this is the case, the URL from #2 will be used as the `basePath` of the service when generating the code.
 
     Using files for the codegen is a good idea for automating the build process without having to launch a server to provide the json.
-
-4.  If the api requires a key, put it here.
 
 5.  If you are using a snapshot, you'll need to add the Sonatype OSS repository, as shown
