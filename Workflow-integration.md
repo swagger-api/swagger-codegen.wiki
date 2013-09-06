@@ -60,7 +60,7 @@ It's easy to make the codegen a part of your build cycle.  Take the following `p
               <mainClass>JavaPetstoreCodegen</mainClass>
               <args>
                 <!-- See note #2 -->
-                <arg>http://petstore.swagger.wordnik.com/api/api-docs.json</arg>
+                <arg>http://petstore.swagger.wordnik.com/api/api-docs</arg>
                 <!-- See note #3 -->
                 <arg>special-key</arg>
               </args>
