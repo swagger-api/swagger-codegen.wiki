@@ -123,7 +123,7 @@ It's easy to make the codegen a part of your build cycle.  Take the following `p
   </dependencies>
   <properties>
     <codegen-version>2.0.7</codegen-version>
-    <scala-version>2.10</scala-version>
+    <scala-version>2.10.0</scala-version>
     <junit-version>4.8.1</junit-version>
     <maven-plugin-version>3.1.0</maven-plugin-version>
   </properties>
