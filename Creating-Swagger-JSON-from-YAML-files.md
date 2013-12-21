@@ -23,3 +23,17 @@ writing to output/user.yml.json
 ```
 
 Now you have converted from yaml to json format, and can use all the swagger-codegen tools against them.
+
+The yaml structure is very simple, and mirrors the json structure used with swagger.  See these examples:
+
+### Resource Listing
+[api-docs.yml](https://github.com/wordnik/swagger-codegen/blob/master/samples/yaml/api-docs.yml)
+
+### Pet Api Declaration
+[pet.yml](https://github.com/wordnik/swagger-codegen/blob/master/samples/yaml/pet.yml)
+
+### Store Api Declaration
+[store.yml](https://github.com/wordnik/swagger-codegen/blob/master/samples/yaml/store.yml)
+
+### User Api Declaration
+[user.yml](https://github.com/wordnik/swagger-codegen/blob/master/samples/yaml/user.yml)
