@@ -110,7 +110,7 @@ It's easy to make the codegen a part of your build cycle.  Take the following `p
   <dependencies>
     <dependency>
       <groupId>com.wordnik</groupId>
-      <artifactId>swagger-codegen_2.10</artifactId>
+      <artifactId>swagger-codegen_2.9.1</artifactId>
       <version>${codegen-version}</version>
       <scope>compile</scope>
     </dependency>
@@ -122,8 +122,8 @@ It's easy to make the codegen a part of your build cycle.  Take the following `p
     </dependency>
   </dependencies>
   <properties>
-    <codegen-version>2.0.7</codegen-version>
-    <scala-version>2.10.0</scala-version>
+    <codegen-version>2.0.13</codegen-version>
+    <scala-version>2.9.1</scala-version>
     <junit-version>4.8.1</junit-version>
     <maven-plugin-version>3.1.0</maven-plugin-version>
   </properties>
