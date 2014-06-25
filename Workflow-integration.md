@@ -1,4 +1,6 @@
-# You can add swagger-codegen into your workflow in a number of ways.
+# Integrating Swagger codegen
+
+You can add the codegen to your workflow a number of ways.
 
 ## Templates
 
