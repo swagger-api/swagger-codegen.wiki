@@ -71,14 +71,14 @@ It's easy to make the codegen a part of your build cycle.  Take the following `p
             </launcher>
             <launcher>
               <id>objc-codegen</id>
-              <mainClass>ObjcPetstoreCodegen</mainClass>
+              <mainClass>com.wordnik.swagger.codegen.BasicObjcGenerator</mainClass>
               <args>
-                <arg>http://petstore.swagger.wordnik.com/api/api-docs.json</arg>
+                <arg>http://petstore.swagger.wordnik.com/api/api-docs</arg>
                 <arg>special-key</arg>
                 <arg></arg>
               </args>
               <jvmArgs>
-                <jvmArg>-DfileMap=src/test/resources/petstore-1.2/api-docs</jvmArg>
+                <!--jvmArg>-DfileMap=src/test/resources/petstore-1.2/api-docs</jvmArg-->
               </jvmArgs>
             </launcher>
           </launchers>
@@ -130,17 +130,17 @@ It's easy to make the codegen a part of your build cycle.  Take the following `p
 </project>
 ```
 
-Now to generate the java client, you simply run:
-
-`mvn scala:run -Dlauncher=java-codegen`
-
-which executes the codegen script under `src/main/scala` named `JavaPetstoreCodegen`.
-
 To generate the objective-c client, run:
 
 `mvn scala:run -Dlauncher=objc-codegen`
 
-which executes the codegen script under `src/main/scala` named `ObjcPetstoreCodegen`.
+which executes the default objective-c script.
+
+Now to generate the java client, you simply run:
+
+`mvn scala:run -Dlauncher=java-codegen`
+
+which executes the codegen script under `src/main/scala` named `JavaPetstoreCodegen`.  Note!  To run this, you'll need to copy some files from the codegen project, or run this `pom.xml` from the codegen source folder.
 
 Some notes:
 
