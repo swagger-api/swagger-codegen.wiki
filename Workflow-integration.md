@@ -108,7 +108,17 @@ It's easy to make the codegen a part of your build cycle.  Take the following `p
       <id>sonatype-snapshots</id>
       <url>https://oss.sonatype.org/content/repositories/snapshots</url>
     </repository>
+    <repository>
+      <id>central</id>
+      <url>https://repo1.maven.org/maven2</url>
+    </repository>
   </repositories>
+  <pluginRepositories>
+    <pluginRepository>
+      <id>central</id>
+      <url>http://repo1.maven.org/maven2</url>
+    </pluginRepository>
+  </pluginRepositories>
   <dependencies>
     <dependency>
       <groupId>com.wordnik</groupId>
@@ -127,7 +137,7 @@ It's easy to make the codegen a part of your build cycle.  Take the following `p
     <codegen-version>2.0.13</codegen-version>
     <scala-version>2.9.1</scala-version>
     <junit-version>4.8.1</junit-version>
-    <maven-plugin-version>3.1.0</maven-plugin-version>
+    <maven-plugin-version>3.1.6</maven-plugin-version>
   </properties>
 </project>
 ```
