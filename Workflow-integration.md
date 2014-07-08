@@ -109,7 +109,7 @@ It's easy to make the codegen a part of your build cycle.  Take the following `p
       <url>https://oss.sonatype.org/content/repositories/snapshots</url>
     </repository>
     <repository>
-      <id>central</id>
+      <id>sonatype-releases</id>
       <url>https://oss.sonatype.org/content/repositories/releases</url>
     </repository>
   </repositories>
