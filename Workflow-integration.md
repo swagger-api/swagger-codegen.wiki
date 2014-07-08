@@ -112,11 +112,15 @@ It's easy to make the codegen a part of your build cycle.  Take the following `p
       <id>sonatype-releases</id>
       <url>https://oss.sonatype.org/content/repositories/releases</url>
     </repository>
+    <repository>
+      <id>maven-central</id>
+      <url>http://repo1.maven.org/maven2</url>
+    </repository>
   </repositories>
   <pluginRepositories>
     <pluginRepository>
       <id>central</id>
-      <url>https://oss.sonatype.org/content/repositories/releases</url>
+      <url>http://repo1.maven.org/maven2</url>
     </pluginRepository>
   </pluginRepositories>
   <dependencies>
