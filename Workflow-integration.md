@@ -116,7 +116,7 @@ It's easy to make the codegen a part of your build cycle.  Take the following `p
   <pluginRepositories>
     <pluginRepository>
       <id>central</id>
-      <url>http://repo1.maven.org/maven2</url>
+      <url>https://repo1.maven.org/maven2</url>
     </pluginRepository>
   </pluginRepositories>
   <dependencies>
