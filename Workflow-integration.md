@@ -59,7 +59,7 @@ It's easy to make the codegen a part of your build cycle.  Take the following `p
             <launcher>
               <id>java-codegen</id>
               <!-- See note #1 -->
-              <mainClass>JavaPetstoreCodegen</mainClass>
+              <mainClass>com.wordnik.swagger.codegen.BasicJavaGenerator</mainClass>
               <args>
                 <!-- See note #2 -->
                 <arg>http://petstore.swagger.wordnik.com/api/api-docs</arg>
@@ -68,7 +68,7 @@ It's easy to make the codegen a part of your build cycle.  Take the following `p
               </args>
               <jvmArgs>
                 <!-- See note #4 -->
-                <jvmArg>-DfileMap=src/test/resources/petstore-1.2/api-docs</jvmArg>
+                <!--jvmArg>-DfileMap=src/test/resources/petstore-1.2/api-docs</jvmArg-->
               </jvmArgs>
             </launcher>
             <launcher>
