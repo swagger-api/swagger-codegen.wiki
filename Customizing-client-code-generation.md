@@ -15,4 +15,4 @@ override def importMapping = super.importMapping ++ Map(
     "User" -> "com.yourpackage.existingModels.User")
 ```
 
-Now the codegen will know to import from that specific package.
+Now the codegen will know what to import from that specific package.
