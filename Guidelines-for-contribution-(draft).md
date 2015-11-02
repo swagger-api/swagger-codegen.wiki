@@ -1,7 +1,7 @@
 ## Before submitting a PR
 
- - Search the [open issue](github.com/swagger-api/swagger-codegen/issues) to ensure no one else has reported something similar and no one is actively working on similar proposed change.
- - If no one has suggested something similar, open an ["issue"](github.com/swagger-api/swagger-codegen/issues) with your suggestion to gather feedback from the community.
+ - Search the [open issue](https://github.com/swagger-api/swagger-codegen/issues) to ensure no one else has reported something similar and no one is actively working on similar proposed change.
+ - If no one has suggested something similar, open an ["issue"](https://github.com/swagger-api/swagger-codegen/issues) with your suggestion to gather feedback from the community.
 
 ## How to contribute
 
