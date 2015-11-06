@@ -24,6 +24,7 @@ Code change should conform to the programming style guide of the respective lang
 - PHP: https://github.com/php-fig/fig-standards/blob/master/accepted/PSR-2-coding-style-guide.md
 - Python: https://www.python.org/dev/peps/pep-0008/
 - Ruby: https://github.com/bbatsov/ruby-style-guide
+- TypeScript: https://github.com/Microsoft/TypeScript/wiki/Coding-guidelines
 
 
 For other langauges, feel free to suggest.
