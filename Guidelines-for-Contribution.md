@@ -1,3 +1,12 @@
+## Before submitting an issue
+
+ - Before submitting an issue, search the [open issue](https://github.com/swagger-api/swagger-codegen/issues) and [closed issue](https://github.com/swagger-api/swagger-codegen/issues?q=is%3Aissue+is%3Aclosed) to ensure no one else has reported something similar before.
+ - The issue should contain details on how to repeat the issue, e.g. 
+   - the Swagger spec for reproducing the issue (:bulb: use [Gist](https://gist.github.com) to share). If the Swagger spec cannot be shared publicly, it will be hard for the community to help
+   - version of Swagger Codegen
+   - language (`-l` in the command line, e.g. java, csharp, php)
+ - You can also make a suggestion or ask a question by opening an "issue"
+
 ## Before submitting a PR
 
  - Search the [open issue](https://github.com/swagger-api/swagger-codegen/issues) to ensure no one else has reported something similar and no one is actively working on similar proposed change.
@@ -27,7 +36,7 @@ Code change should conform to the programming style guide of the respective lang
 - TypeScript: https://github.com/Microsoft/TypeScript/wiki/Coding-guidelines
 
 
-For other langauges, feel free to suggest.
+For other languages, feel free to suggest.
 
 You may find the current code base not 100% conform to the coding style and we welcome contributions to fix those.
 
@@ -42,7 +51,7 @@ To test the templates, please perform the following:
 To start the CI tests, run `mvn verify -Psamples`
 
 ### Tips
-- Smaller change are easier for review
+- Smaller changes are easier to review
 - [Optional] For bug fixes, provide a Swagger spec to repeat the issue so that the reviewer can use it to confirm the fix
 - Add test case(s) to cover the change
 - Document the fix in the code to make the code more readable
