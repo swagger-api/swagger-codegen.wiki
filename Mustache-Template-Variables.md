@@ -3,7 +3,7 @@ To obtain a list of variables (tags) available in the mustache template. Please 
 java -jar modules/swagger-codegen-cli/target/swagger-codegen-cli.jar generate \
   -i http://petstore.swagger.io/v2/swagger.json \
   -l csharp \
-  -D debugModels=true
+  -DdebugModels
 ```
 and here is part of the output:
 ```
