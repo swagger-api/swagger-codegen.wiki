@@ -1,9 +1,8 @@
 To obtain a list of variables (tags) available in the mustache template. Please use `debugOperations` and `debugModels`. Heres is an example for variables in the model templates:
 ```
-java -jar modules/swagger-codegen-cli/target/swagger-codegen-cli.jar generate \
+java -DdebugModels -jar modules/swagger-codegen-cli/target/swagger-codegen-cli.jar generate \
   -i http://petstore.swagger.io/v2/swagger.json \
   -l csharp \
-  -DdebugModels
 ```
 and here is part of the output:
 ```
@@ -32,10 +31,9 @@ and here is part of the output:
 ```
 For operation (resource) templates, please use `debugOperations` instead:
 ```
-java -jar modules/swagger-codegen-cli/target/swagger-codegen-cli.jar generate \
+java -DdebugOperations -jar modules/swagger-codegen-cli/target/swagger-codegen-cli.jar generate \
   -i http://petstore.swagger.io/v2/swagger.json \
   -l csharp \
-  -DdebugOperations
 ```
 Here is part of the result
 ```
