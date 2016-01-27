@@ -35,7 +35,7 @@ For operation (resource) templates, please use `debugOperations` instead:
 java -jar modules/swagger-codegen-cli/target/swagger-codegen-cli.jar generate \
   -i http://petstore.swagger.io/v2/swagger.json \
   -l csharp \
-  -D debugOperations=true
+  -DdebugOperations
 ```
 Here is part of the result
 ```
