@@ -1,7 +1,7 @@
 # Table of contents
 
  - [General](#general)
- - [Generator Service](#generator service)
+ - [Generator Service](#generator-service)
 
 
 ## GENERAL
