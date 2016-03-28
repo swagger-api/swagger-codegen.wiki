@@ -16,11 +16,11 @@ https://generator.swagger.io/
 
 The API is split in to two sections: client and server. The endpoints under client are meant for generating code to consume an API. The endpoints under server are meant for generating code to run the API itself (server stubs etc).
 
-Each section has 4 endpoints:
-1. Get a list of languages/frameworks that you can generate code for
-1. Get options schema for a language/framework (where do these options go? options in GeneratorInput?)
-1. Post GeneratorInput to generate code to a zip file and get back link to file
-1. Get zip file (download)
+Each section has 4 endpoints
+* Get a list of languages/frameworks that you can generate code for
+* Get options schema for a language/framework (where do these options go? options in GeneratorInput?)
+* Post GeneratorInput to generate code to a zip file and get back link to file
+* Get zip file (download)
 
 Example node script to generate typescript client from swagger.yaml
 ```javascript
