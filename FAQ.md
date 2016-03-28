@@ -18,9 +18,9 @@ The API is split in to two sections: client and server. The endpoints under clie
 
 Each section has 4 endpoints:
 1. Get a list of languages/frameworks that you can generate code for
-2. Get options schema for a language/framework (where do these options go? options in GeneratorInput?)
-3. Post GeneratorInput to generate code to a zip file and get back link to file
-4. Get zip file (download)
+1. Get options schema for a language/framework (where do these options go? options in GeneratorInput?)
+1. Post GeneratorInput to generate code to a zip file and get back link to file
+1. Get zip file (download)
 
 Example node script to generate typescript client from swagger.yaml
 ```javascript
