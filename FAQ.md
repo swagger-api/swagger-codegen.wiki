@@ -23,7 +23,7 @@ Each section has 4 endpoints
 * Post GeneratorInput to generate code to a zip file and get back link to file
 * Get zip file (download)
 
-Example node script to generate typescript client from swagger.yaml
+Example node script to generate typescript angular client from swagger.yaml
 ```javascript
 var fs = require('fs');
 var path = require('path');
