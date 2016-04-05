@@ -2,6 +2,7 @@
 
  - [General](#general)
  - [Generator Service](#generator-service)
+ - [Java](#java)
 
 
 ## GENERAL
@@ -75,4 +76,8 @@ fs.readFile(path.resolve('swagger.yaml'), 'utf8', function (error, yaml) {
 });
 ```
 
+## Java
 
+### Using Java API client to make request results in SSL errors due to invalid certificate. Is there a way to bypass that?
+
+Yes, please refer to http://stackoverflow.com/a/6055903/677735
