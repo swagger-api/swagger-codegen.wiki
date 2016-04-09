@@ -3,7 +3,7 @@
  - [General](#general)
  - [Generator Service](#generator-service)
  - [Java](#java)
-
+ - [Android](#android)
 
 ## GENERAL
 
@@ -81,3 +81,36 @@ fs.readFile(path.resolve('swagger.yaml'), 'utf8', function (error, yaml) {
 ### Using Java API client to make request results in SSL errors due to invalid certificate. Is there a way to bypass that?
 
 Yes, please refer to http://stackoverflow.com/a/6055903/677735
+
+## Android
+
+### How can I generate an Android SDK?
+
+**The Java SDK is also compatible with Android.**
+
+[RECOMMENDED] To generate the Java SDK with `okhttp` and `gson` libraries, run the following:
+```
+mvn clean package
+java -jar modules/swagger-codegen-cli/target/swagger-codegen-cli.jar generate \
+  -i http://petstore.swagger.io/v2/swagger.json \
+  -l java --library=okhttp-gson \
+  -o /var/tmp/java/okhttp-gson/ 
+```
+
+You can also generate the Java SDK with other HTTP libraries by replacing `okhttp-gson` with `retrofit` for example. For a list of support libraries, please run
+
+```
+java -jar modules/swagger-codegen-cli/target/swagger-codegen-cli.jar config-help -l java
+```  
+
+To generate the Android SDK with [`volley`](https://github.com/mcxiaoke/android-volley), please run
+```
+mvn clean package
+java -jar modules/swagger-codegen-cli/target/swagger-codegen-cli.jar generate \
+  -i http://petstore.swagger.io/v2/swagger.json \
+  -l android --library=volley \
+  -o /var/tmp/android/volley/ 
+```
+We do **not** recommend using the default HTTP library (Apache HttpClient) with `android` as it's not actively maintained.
+
+For discussion related to method count, please refer to https://github.com/swagger-api/swagger-codegen/issues/687
