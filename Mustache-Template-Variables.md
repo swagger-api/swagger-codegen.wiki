@@ -1,3 +1,9 @@
+- [Mustache template variables in the model](#mustache-template-variables-in-the-model)
+- [Mustache template variables in the operation](#mustache-template-variables-in-the-operation)
+- [Usage](#usage)
+
+## Mustache template variables in the model 
+
 To obtain a list of variables (tags) available in the mustache template. Please use `debugOperations` and `debugModels`. Heres is an example for variables in the model templates:
 ```
 java -DdebugModels -jar modules/swagger-codegen-cli/target/swagger-codegen-cli.jar generate \
@@ -29,6 +35,8 @@ and here is part of the output:
       "isEnum" : false
     }, {
 ```
+## Mustache template variables in the operation 
+
 For operation (resource) templates, please use `debugOperations` instead:
 ```
 java -DdebugOperations -jar modules/swagger-codegen-cli/target/swagger-codegen-cli.jar generate \
@@ -144,3 +152,7 @@ Here is part of the result
       "hasFormParams" : false
     }, {
 ```
+## Usage
+
+For usage of the template variable, enter the variable name (e.g. basePath) in the search box and submit. Then filter by `HTML & Django` under **Languages**, e.g. https://github.com/swagger-api/swagger-codegen/search?l=html%2Bdjango&q=basepath&utf8=%E2%9C%93
+
