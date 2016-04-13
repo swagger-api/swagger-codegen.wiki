@@ -7,6 +7,21 @@
 
 ## GENERAL
 
+### How to debug Swagger Codegen?
+
+You can leverage the following debug flags when generating the libraries:
+- [debugSwagger] prints the swagger specification as interpreted by the codegen
+- [debugModels] prints models passed to the template engine
+- [debugOperations] prints operations passed to the template engine
+- [debugSupportingFiles] prints additional data passed to the template engine
+
+Here is an example using `debugModels`:
+```
+mvn clean package
+java -DdebugModels=true -jar modules/swagger-codegen-cli/target/swagger-codegen-cli.jar generate \
+  -i http://petstore.swagger.io/v2/swagger.json \
+  -l ruby -o /var/tmp/ruby/
+```
 ### How do "tags" affect the generated code?
 
 `tags` basically groups endpoints into the same API class file. For example, an endpoint with the "store" `tags` will be generated in the `StoreApi` class file.
