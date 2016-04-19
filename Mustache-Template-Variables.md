@@ -1,6 +1,7 @@
 - [Mustache template variables in the model](#mustache-template-variables-in-the-model)
 - [Mustache template variables in the operation](#mustache-template-variables-in-the-operation)
 - [Usage](#usage)
+- [Tips](#tips)
 
 ## Mustache template variables in the model 
 
@@ -155,4 +156,12 @@ Here is part of the result
 ## Usage
 
 For usage of the template variable, enter the variable name (e.g. basePath) in the search box and submit. Then filter by `HTML & Django` under **Languages**, e.g. https://github.com/swagger-api/swagger-codegen/search?l=html%2Bdjango&q=basepath&utf8=%E2%9C%93
+
+## Tips
+
+To access the first or last element in a list
+```
+{{#vars}}{{#-first}} this is the first element {{.}} {{/-first}}{{/vars}}
+{{#vars}}{{#-last}} this is the last element {{.}} {{/-last}}{{/vars}}
+```
 
