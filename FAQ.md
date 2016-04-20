@@ -28,6 +28,10 @@ java -DdebugModels=true -jar modules/swagger-codegen-cli/target/swagger-codegen-
 
 Ref: https://github.com/OAI/OpenAPI-Specification/blob/master/versions/2.0.md#tagObject
 
+### How to import Java objects that are not defined as model in the OpenAPI/Swagger spec?
+
+Please refer to https://github.com/swagger-api/swagger-codegen#bringing-your-own-models
+
 ## Generator Service
 https://generator.swagger.io/
 
