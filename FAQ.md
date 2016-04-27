@@ -43,6 +43,10 @@ Please refer to http://rypress.com/tutorials/git/rebasing
 
 Please refer to https://help.github.com/articles/changing-author-info/
 
+### Any useful git tips to share?
+
+Yes, http://www.alexkras.com/19-git-tips-for-everyday-use/
+
 ## Generator Service
 https://generator.swagger.io/
 
