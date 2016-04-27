@@ -1,6 +1,7 @@
 # Table of contents
 
  - [General](#general)
+ - [git](#git)
  - [Generator Service](#generator-service)
  - [Java](#java)
  - [Android](#android)
@@ -31,6 +32,16 @@ Ref: https://github.com/OAI/OpenAPI-Specification/blob/master/versions/2.0.md#ta
 ### How to import Java objects that are not defined as model in the OpenAPI/Swagger spec?
 
 Please refer to https://github.com/swagger-api/swagger-codegen#bringing-your-own-models
+
+## git
+
+### How can I rebase my PR on the latest master?
+
+Please refer to http://rypress.com/tutorials/git/rebasing
+
+### How can I update commits that are not linked to my Github account?
+
+Please refer to https://help.github.com/articles/changing-author-info/
 
 ## Generator Service
 https://generator.swagger.io/
