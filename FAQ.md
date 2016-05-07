@@ -5,6 +5,7 @@
  - [Generator Service](#generator-service)
  - [Java](#java)
  - [Android](#android)
+ - [C#](#c-sharp)
 
 ## GENERAL
 
@@ -148,3 +149,9 @@ java -jar modules/swagger-codegen-cli/target/swagger-codegen-cli.jar generate \
 We do **not** recommend using the default HTTP library (Apache HttpClient) with `android` as it's not actively maintained.
 
 For discussion related to method count, please refer to https://github.com/swagger-api/swagger-codegen/issues/687
+
+## C-Sharp
+
+### I got the warning `CSC:  warning CS2002: Source file 'Api/FakeApi.cs' specified multiple times` in Xamarin. How can I resolve it?
+
+The warning has no impact to the build process so you should be able to build the solution without issue. The warning should be addressed in the upcoming stable release of Xamarin. 
