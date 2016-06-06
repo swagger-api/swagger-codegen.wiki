@@ -2,10 +2,21 @@
 
 (All examples are in YAML format)
 
+### ObjC
+#### x-objc-operationId
+
+To customize the method name, you can provide a different name in x-objc-operationId, e.g.
+```
+summary: Add a new pet to the store
+description: ''
+operationId: addPet
+x-objc-operationId: CreateNewPet
+```  
+
 ### Java (Feign)
 #### x-accepts
 
-A single `Accepts` value as the Feign API client needs a single value for `Accepts` header, e.g.:
+A single `Accepts` value as the Feign API client needs a single value for `Accepts` header, e.g.
 ```
 consumes:
   - application/json
@@ -15,7 +26,7 @@ x-accepts: application/json
 
 #### x-content-type
 
-A single "Content-Type" value as the Feign API client needs a single vlaue for `Content-Type` header, e.g.:
+A single "Content-Type" value as the Feign API client needs a single vlaue for `Content-Type` header, e.g.
 ```
 produces:
   - application/xml
