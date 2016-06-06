@@ -7,6 +7,9 @@
 
 A single `Accepts` value as the Feign API client needs a single value for `Accepts` header, e.g.:
 ```
+consumes:
+  - application/json
+  - application/xml
 x-accepts: application/json
 ```
 
@@ -14,6 +17,9 @@ x-accepts: application/json
 
 A single "Content-Type" value as the Feign API client needs a single vlaue for `Content-Type` header, e.g.:
 ```
+produces:
+  - application/xml
+  - application/json
 x-content-type: application/json
 ```
 
