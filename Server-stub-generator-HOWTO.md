@@ -13,7 +13,7 @@ Here is the documentation to generate a server for a couple different frameworks
   - [Java SpringBoot](#java-springboot)
   - [Haskell Servant](#haskell-servant)
   - [ASP.NET 5 Web API](#aspnet-5-web-api)
-  - [Go server](#go-server)
+  - [Go Server](#go-server)
 
 ### Node.js
 
@@ -163,12 +163,12 @@ java -jar modules/swagger-codegen-cli/target/swagger-codegen-cli.jar generate \
   -o samples/server/petstore/aspnet5
 ```
 
-### Go server
+### Go Server
 ```
 java -jar modules/swagger-codegen-cli/target/swagger-codegen-cli.jar generate \
   -i http://petstore.swagger.io/v2/swagger.json \
   -l go-server \
-  -o samples/server/petstore/aspnet5
+  -o samples/server/petstore/go-server
 ```
 
 
