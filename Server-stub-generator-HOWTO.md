@@ -14,6 +14,7 @@ Here is the documentation to generate a server for a couple different frameworks
   - [Haskell Servant](#haskell-servant)
   - [ASP.NET 5 Web API](#aspnet-5-web-api)
   - [Go Server](#go-server)
+  - [NancyFX](#nancyfx-module)
 
 ### Node.js
 
@@ -174,4 +175,13 @@ java -jar modules/swagger-codegen-cli/target/swagger-codegen-cli.jar generate \
   -o samples/server/petstore/go-server
 ```
 
-
+### NancyFX Module
+```
+git clone https://github.com/swagger-api/swagger-codegen
+cd swagger-codegen
+mvn clean package
+java -jar modules/swagger-codegen-cli/target/swagger-codegen-cli.jar generate \
+  -i http://petstore.swagger.io/v2/swagger.json \
+  -l nancyfx \
+  -o samples/server/petstore/nancyfx
+```
