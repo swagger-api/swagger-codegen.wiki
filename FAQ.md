@@ -9,6 +9,14 @@
 
 ## GENERAL
 
+### How long does it take to release a stable version (e.g. 2.1.5 => 2.1.6)?
+
+For tiny release (e.g. 2.1.5 to 2.1.6), it will take roughly 3 to 4 months. 
+
+For minor release (e.g. 2.1.6 to 2.2.0), it will take roughly 4 to 6 months, depending on the features/bug fixes included in the minor release.
+
+For major release, it should probably take more than 6 months.
+
 ### How to debug Swagger Codegen?
 
 You can leverage the following debug flags when generating the libraries:
