@@ -1,9 +1,11 @@
-Here is the documentation to generate a server for a couple different frameworks. If you want to contribute to make it better, please click on the "Edit" button to update the documentation.
+Here is the documentation to generate a server stub for a couple different frameworks. If you want to contribute to make it better, please click on the "Edit" button to update the documentation.
 
   - [Node.js](#nodejs)
+  - [PHP Lumen](#php-lumen)
   - [PHP Slim](#php-slim)
   - [PHP Silex](#php-silex)
   - [Python Flask (Connexion)](#python-flask-connexion)
+  - [Ruby on Rails5](#ruby-on-rails5)
   - [Ruby Sinatra](#ruby-sinatra)
   - [Scala Scalatra](#scala-scalatra)
   - [Java JAX-RS (Java JAX-RS (Jersey)](#java-jax-rs-jersey)
@@ -23,6 +25,14 @@ java -jar modules/swagger-codegen-cli/target/swagger-codegen-cli.jar generate \
   -i http://petstore.swagger.io/v2/swagger.json \
   -l nodejs-server \
   -o samples/server/petstore/nodejs
+```
+### PHP Lumen
+
+```
+java -jar modules/swagger-codegen-cli/target/swagger-codegen-cli.jar generate \
+  -i http://petstore.swagger.io/v2/swagger.json \
+  -l lumne \
+  -o samples/server/petstore/lumen
 ```
 
 ### PHP Slim
@@ -50,6 +60,15 @@ java -jar modules/swagger-codegen-cli/target/swagger-codegen-cli.jar generate \
   -i http://petstore.swagger.io/v2/swagger.json \
   -l python-flask \
   -o samples/server/petstore/flaskConnexion
+```
+
+### Ruby On Rails 5
+
+```
+java -jar modules/swagger-codegen-cli/target/swagger-codegen-cli.jar generate \
+  -i http://petstore.swagger.io/v2/swagger.json \
+  -l rails5 \
+  -o samples/server/petstore/rails5
 ```
 
 ### Ruby Sinatra
