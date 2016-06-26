@@ -6,7 +6,7 @@ Here is the documentation to generate a server for a couple different frameworks
   - [Python Flask (Connexion)](#python-flask-connexion)
   - [Ruby Sinatra](#ruby-sinatra)
   - [Scala Scalatra](#scala-scalatra)
-  - [Java JAX-RS (Java JAX-RS (Jersey v1.18)](#java-jax-rs-jersey-v118)
+  - [Java JAX-RS (Java JAX-RS (Jersey)](#java-jax-rs-jersey)
   - [Java JAX-RS (Apache CXF 2 / 3)](#java-jax-rs-apache-cxf-2--3)
   - [Java JAX-RS (Resteasy)](#java-jax-rs-resteasy)          
   - [Java Spring MVC](#java-spring-mvc)
@@ -69,13 +69,21 @@ java -jar modules/swagger-codegen-cli/target/swagger-codegen-cli.jar generate \
   -o samples/server/petstore/scalatra
 ```
 
-### Java JAX-RS (Jersey v1.18)
-
+### Java JAX-RS (Jersey)
+The default use Jersey 2.x
 ```
 java -jar modules/swagger-codegen-cli/target/swagger-codegen-cli.jar generate \
   -i http://petstore.swagger.io/v2/swagger.json \
   -l jaxrs \
-  -o samples/server/petstore/jaxrs-jersey
+  -o samples/server/petstore/jaxrs/jersey2
+```
+
+To use Jersey 1.x:
+```
+java -jar modules/swagger-codegen-cli/target/swagger-codegen-cli.jar generate \
+  -i http://petstore.swagger.io/v2/swagger.json \
+  -l jaxrs --library=jersey1 \
+  -o samples/server/petstore/jaxrs/jersey1
 ```
 
 ### Java JAX-RS (Apache CXF 2 / 3)
