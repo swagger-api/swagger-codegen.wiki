@@ -6,6 +6,8 @@
  - [Java](#java)
  - [Android](#android)
  - [C#](#c-sharp)
+ - [Objective-C](#objective-c)
+ - [Swift](#swift)
 
 ## GENERAL
 
@@ -163,3 +165,28 @@ For discussion related to method count, please refer to https://github.com/swagg
 ### I got the warning `CSC:  warning CS2002: Source file 'Api/FakeApi.cs' specified multiple times` in Xamarin. How can I resolve it?
 
 The warning has no impact to the build process so you should be able to build the solution without issue. The warning should be addressed in the upcoming stable release of Xamarin. 
+
+## Objective-C
+
+### How do I run integration test with Petstore ObjC API client?
+
+Here are the steps:
+```
+git clone https://github.com/swagger-api/swagger-codegen.git
+cd swagger-codegen/samples/client/petstore/objc/default/SwaggerClientTests
+mvn integration-test
+```
+
+Besides `default` (folder) ObjC API client, there's also `core-data` for another ObjC API client with [Core Data support](https://en.wikipedia.org/wiki/Core_Data).
+
+## Swift
+
+### How do I run integration test with Petstore Swift API client?
+
+Here are the steps:
+```
+git clone https://github.com/swagger-api/swagger-codegen.git
+cd swagger-codegen/samples/client/petstore/swift/default/SwaggerClientTests
+mvn integration-test
+```
+Besides `default` (folder), there's another folder `promisekit` for Swift API client with [PromiseKit support](https://github.com/mxcl/PromiseKit)
