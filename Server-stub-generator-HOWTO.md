@@ -8,7 +8,7 @@ Here is the documentation to generate a server stub for a couple different frame
   - [Ruby on Rails5](#ruby-on-rails5)
   - [Ruby Sinatra](#ruby-sinatra)
   - [Scala Scalatra](#scala-scalatra)
-  - [Java JAX-RS 2.0 spec](#java-jax-rs-2-0)
+  - [Java JAX-RS 2.0 spec](#java-jax-rs-20-spec)
   - [Java JAX-RS (Java JAX-RS (Jersey)](#java-jax-rs-jersey)
   - [Java JAX-RS (Apache CXF 2 / 3)](#java-jax-rs-apache-cxf-2--3)
   - [Java JAX-RS (Resteasy)](#java-jax-rs-resteasy)          
