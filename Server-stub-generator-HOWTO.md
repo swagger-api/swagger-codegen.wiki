@@ -134,6 +134,7 @@ This Codegen will generate a complete web application stub.
 * configuration dependencies:
    * Jackson is used as provider (is already included as dependency of swagger-jaxrs)
    * Spring is used for configuration of CXF
+* configuration files for Jboss is included (jboss-web.xml)
 
 #### CXF 2
 If you are using CXF v2.x, you must provided a custom ```ResourceComparator``` class. This class will help CXF to choose the good resource interface for mapping an incomming request. The default behavior of CXF v2.x is not correct when many resources interface have the same global path.
