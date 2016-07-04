@@ -129,12 +129,11 @@ This Codegen only generate a minimalist server stub. You must add the CXF depend
 This Codegen will generate a complete web application stub.
 
 * supports bean-validation-api annotations (currently not supported by CXF wadl2java...)
+* uses the CXF 3 Swagger2Feature for supplying the Swagger-API
+* provides test classes for each operation (using JAXRSClientFactory)
 * configuration dependencies:
    * Jackson is used as provider (is already included as dependency of swagger-jaxrs)
    * Spring is used for configuration of CXF
-* uses the CXF 3 Swagger2Feature for supplying the Swagger-API
-* added test templates to generate test classes
-   * uses JAXRSClientFactory for the test classes
 
 #### CXF 2
 If you are using CXF v2.x, you must provided a custom ```ResourceComparator``` class. This class will help CXF to choose the good resource interface for mapping an incomming request. The default behavior of CXF v2.x is not correct when many resources interface have the same global path.
