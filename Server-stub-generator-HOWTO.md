@@ -125,7 +125,7 @@ java -jar modules/swagger-codegen-cli/target/swagger-codegen-cli.jar generate \
 
 This Codegen only generate a minimalist server stub. You must add the CXF dependency to your classpath (eg: with Maven)
 
-#### Update (see #2017):
+#### Update (scheduled for 2.1.5):
 This Codegen will generate a complete web application stub.
 
 * supports bean-validation-api annotations (currently not supported by CXF wadl2java...)
