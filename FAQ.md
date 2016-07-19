@@ -52,7 +52,7 @@ Please refer to http://rypress.com/tutorials/git/rebasing
 
 ### How can I update commits that are not linked to my Github account?
 
-Please refer to https://help.github.com/articles/changing-author-info/
+Please refer to https://help.github.com/articles/changing-author-info/ or you can simply add the email address in the commit as your secondary email address in your Github account.
 
 ### Any useful git tips to share?
 
