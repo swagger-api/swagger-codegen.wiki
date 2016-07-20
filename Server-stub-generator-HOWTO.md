@@ -30,6 +30,9 @@ java -jar modules/swagger-codegen-cli/target/swagger-codegen-cli.jar generate \
 ### PHP Lumen
 
 ```
+git clone https://github.com/swagger-api/swagger-codegen
+cd swagger-codegen
+mvn clean package
 java -jar modules/swagger-codegen-cli/target/swagger-codegen-cli.jar generate \
   -i http://petstore.swagger.io/v2/swagger.json \
   -l lumne \
@@ -39,6 +42,9 @@ java -jar modules/swagger-codegen-cli/target/swagger-codegen-cli.jar generate \
 ### PHP Slim
 
 ```
+git clone https://github.com/swagger-api/swagger-codegen
+cd swagger-codegen
+mvn clean package
 java -jar modules/swagger-codegen-cli/target/swagger-codegen-cli.jar generate \
   -i http://petstore.swagger.io/v2/swagger.json \
   -l slim \
@@ -48,6 +54,9 @@ java -jar modules/swagger-codegen-cli/target/swagger-codegen-cli.jar generate \
 ### PHP Silex
 
 ```
+git clone https://github.com/swagger-api/swagger-codegen
+cd swagger-codegen
+mvn clean package
 java -jar modules/swagger-codegen-cli/target/swagger-codegen-cli.jar generate \
   -i http://petstore.swagger.io/v2/swagger.json \
   -l silex-PHP \
