@@ -190,3 +190,8 @@ cd swagger-codegen/samples/client/petstore/swift/default/SwaggerClientTests
 mvn integration-test
 ```
 Besides `default` (folder), there's another folder `promisekit` for Swift API client with [PromiseKit support](https://github.com/mxcl/PromiseKit)
+```
+git clone https://github.com/swagger-api/swagger-codegen.git
+cd swagger-codegen/samples/client/petstore/swift/promisekit/SwaggerClientTests
+mvn integration-test
+```
