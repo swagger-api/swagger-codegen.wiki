@@ -1,5 +1,6 @@
 Here is the documentation to generate a server stub for a couple different frameworks. If you want to contribute to make it better, please click on the "Edit" button to update the documentation.
 
+  - [Erlang](#erlang)
   - [Node.js](#nodejs)
   - [PHP Lumen](#php-lumen)
   - [PHP Slim](#php-slim)
@@ -18,6 +19,15 @@ Here is the documentation to generate a server stub for a couple different frame
   - [ASP.NET 5 Web API](#aspnet-5-web-api)
   - [Go Server](#go-server)
   - [NancyFX](#nancyfx-module)
+
+### Erlang
+
+```
+java -jar modules/swagger-codegen-cli/target/swagger-codegen-cli.jar generate \
+  -i http://petstore.swagger.io/v2/swagger.json \
+  -l erlang-server \
+  -o samples/server/petstore/erlang
+```
 
 ### Node.js
 
