@@ -15,6 +15,7 @@ Here is the documentation to generate a server stub for a couple different frame
   - [Java JAX-RS (Resteasy)](#java-jax-rs-resteasy)          
   - [Java Spring MVC](#java-spring-mvc)
   - [Java SpringBoot](#java-springboot)
+  - [Java Undertow](#java-undertow)
   - [Haskell Servant](#haskell-servant)
   - [ASP.NET 5 Web API](#aspnet-5-web-api)
   - [Go Server](#go-server)
@@ -213,6 +214,14 @@ in the generated folder try ``` mvn package ``` for build jar.
 Start your server  ``` java -jar target/swagger-springboot-server-1.0.0.jar ```  
 SpringBoot listening on default port 8080
 
+### Java Undertow
+
+```
+java -jar modules/swagger-codegen-cli/target/swagger-codegen-cli.jar generate \
+  -i http://petstore.swagger.io/v2/swagger.json \
+  -l undertow \
+  -o samples/server/petstore/undertow
+```
 
 ### Haskell Servant
 
