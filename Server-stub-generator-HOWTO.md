@@ -6,7 +6,7 @@ Here is the documentation to generate a server stub for a couple different frame
   - [PHP Slim](#php-slim)
   - [PHP Silex](#php-silex)
   - [Python Flask (Connexion)](#python-flask-connexion)
-  - [Ruby on Rails5](#ruby-on-rails5)
+  - [Ruby on Rails5](#ruby-on-rails-5)
   - [Ruby Sinatra](#ruby-sinatra)
   - [Scala Scalatra](#scala-scalatra)
   - [Java JAX-RS 2.0 spec](#java-jax-rs-20-spec)
