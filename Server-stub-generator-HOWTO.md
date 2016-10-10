@@ -251,6 +251,11 @@ java -jar modules/swagger-codegen-cli/target/swagger-codegen-cli.jar generate \
   -o samples/server/petstore/aspnet5
 ```
 
+If you're using Windows 10, please run the following to avoid any potential issue with file encoding:
+```
+set JAVA_OPTS=-Dfile.encoding=UTF-8
+```
+
 ### Go Server
 ```
 git clone https://github.com/swagger-api/swagger-codegen
