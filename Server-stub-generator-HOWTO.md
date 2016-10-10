@@ -12,7 +12,8 @@ Here is the documentation to generate a server stub for a couple different frame
   - [Java JAX-RS 2.0 spec](#java-jax-rs-20-spec)
   - [Java JAX-RS (Java JAX-RS (Jersey)](#java-jax-rs-jersey)
   - [Java JAX-RS (Apache CXF 2 / 3)](#java-jax-rs-apache-cxf-2--3)
-  - [Java JAX-RS (Resteasy)](#java-jax-rs-resteasy)          
+  - [Java JAX-RS (Resteasy)](#java-jax-rs-resteasy)
+  - [Java JAX-RS (Apache CXF framework on Java EE server supporting CDI)](#)         
   - [Java Spring MVC](#java-spring-mvc)
   - [Java SpringBoot](#java-springboot)
   - [Java Undertow](#java-undertow)
@@ -179,6 +180,15 @@ java -jar modules/swagger-codegen-cli/target/swagger-codegen-cli.jar generate \
   -i http://petstore.swagger.io/v2/swagger.json \
   -l jaxrs-resteasy \
   -o samples/server/petstore/jaxrs-resteasy
+```
+
+### Java JAX-RS (Apache CXF framework on Java EE server supporting CDI)        
+
+```
+java -jar modules/swagger-codegen-cli/target/swagger-codegen-cli.jar generate \
+  -i http://petstore.swagger.io/v2/swagger.json \
+  -l jaxrs-cxf-cdi \
+  -o samples/server/petstore/jaxrs-cxf-cdi
 ```
 
 ### Java Spring MVC
