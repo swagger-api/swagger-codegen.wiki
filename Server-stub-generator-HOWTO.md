@@ -13,7 +13,7 @@ Here is the documentation to generate a server stub for a couple different frame
   - [Java JAX-RS (Java JAX-RS (Jersey)](#java-jax-rs-jersey)
   - [Java JAX-RS (Apache CXF 2 / 3)](#java-jax-rs-apache-cxf-2--3)
   - [Java JAX-RS (Resteasy)](#java-jax-rs-resteasy)
-  - [Java JAX-RS (Apache CXF framework on Java EE server supporting CDI)](#)         
+  - [Java JAX-RS (Apache CXF framework on Java EE server supporting CDI)](#java-jax-rs-apache-cxf-framework-on-java-ee-server-supporting-cdi)         
   - [Java Spring MVC](#java-spring-mvc)
   - [Java SpringBoot](#java-springboot)
   - [Java Undertow](#java-undertow)
