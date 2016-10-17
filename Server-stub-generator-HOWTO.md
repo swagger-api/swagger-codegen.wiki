@@ -18,7 +18,7 @@ Here is the documentation to generate a server stub for a couple different frame
   - [Java SpringBoot](#java-springboot)
   - [Java Undertow](#java-undertow)
   - [Haskell Servant](#haskell-servant)
-  - [ASP.NET 5 Web API](#aspnet-5-web-api)
+  - [ASP.NET Core 1.0](#aspnet-core-10)
   - [Go Server](#go-server)
   - [NancyFX](#nancyfx-module)
 
