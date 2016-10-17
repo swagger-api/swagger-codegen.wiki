@@ -242,14 +242,16 @@ java -jar modules/swagger-codegen-cli/target/swagger-codegen-cli.jar generate \
   -o samples/server/petstore/haskell-servant
 ```
 
-### ASP.NET 5 Web API
+### ASP.NET Core 1.0
 
 ```
 java -jar modules/swagger-codegen-cli/target/swagger-codegen-cli.jar generate \
   -i http://petstore.swagger.io/v2/swagger.json \
-  -l aspnet5 \
+  -l aspnetcore \
   -o samples/server/petstore/aspnet5
 ```
+
+`aspnet5` has been deprecated. Please use `aspnetcore` instead.
 
 If you're using Windows 10, please run the following to avoid any potential issue with file encoding:
 ```
