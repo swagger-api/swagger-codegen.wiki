@@ -23,6 +23,8 @@ Here is the documentation to generate a server stub for a couple different frame
   - [Go Server](#go-server)
   - [NancyFX](#nancyfx-module)
 
+## [List of server frameworks supported by Swagger Codegen](list-of-server-frameworks-supported-by-swagger-codegen)
+
 ### Erlang
 
 ```
@@ -305,4 +307,32 @@ java -jar modules/swagger-codegen-cli/target/swagger-codegen-cli.jar generate \
   -i http://petstore.swagger.io/v2/swagger.json \
   -l nancyfx \
   -o samples/server/petstore/nancyfx
+```
+
+## List of server frameworks supported by Swagger Codegen
+
+```
+aspnet5 (deprecated and replaced by aspnetcore)
+aspnetcore
+python-flask
+jaxrs
+jaxrs-cxf
+jaxrs-resteasy
+jaxrs-spec
+jaxrs-cxf-cdi
+inflector
+nancyfx
+nodejs-server
+scalatra
+silex-PHP
+sinatra
+rails5
+slim
+spring
+haskell
+lumen
+go-server
+erlang-server
+undertow
+msf4j
 ```
