@@ -237,6 +237,7 @@ java -jar modules/swagger-codegen-cli/target/swagger-codegen-cli.jar generate \
 ### Java MSF4J
 
 Java Micro Services Framework For Java
+
 MSF4J generator uses java-msf4j as the default library
 ```
 java -jar modules/swagger-codegen-cli/target/swagger-codegen-cli.jar generate \
@@ -244,20 +245,21 @@ java -jar modules/swagger-codegen-cli/target/swagger-codegen-cli.jar generate \
   -l msf4j \
   -o samples/server/petstore/msf4j
 ```
+
 Before you build/run service replace .deploy(new PetApi()) with your actual service class name in Application.java file like .deploy(new ApisAPI()) then it will start that service. If you have multiple service classes add them in , separated manner.
+
 ```
         new MicroservicesRunner()
                 .deploy(new PetApi())
                 .start();
     }
 ```
-To Use-it : in the generated folder try `mvn package` for build jar.
-Start your server: `java -jar target/micro-service-server-1.0.0.jar`
-Java Microservice listening on default port 8080
+To Use-it : in the generated folder try `mvn package` for build jar, then start your server: `java -jar target/micro-service-server-1.0.0.jar` (Java Microservice listening on default port 8080)
 
-Run the following command or simply go to http://127.0.0.1:8080/pet/12 from your browser.
+Run the following command or simply go to http://127.0.0.1:8080/pet/12 from your browser:
+```
 curl http://127.0.0.1:8080/pet/12
-
+```
 ### Haskell Servant
 
 ```
