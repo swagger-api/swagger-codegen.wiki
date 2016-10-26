@@ -23,7 +23,7 @@ Here is the documentation to generate a server stub for a couple different frame
   - [Go Server](#go-server)
   - [NancyFX](#nancyfx-module)
 
-## [List of server frameworks supported by Swagger Codegen](list-of-server-frameworks-supported-by-swagger-codegen)
+## [List of server frameworks supported by Swagger Codegen](https://github.com/swagger-api/swagger-codegen/wiki/Server-stub-generator-HOWTO#list-of-server-frameworks-supported-by-swagger-codegen-1)
 
 ### Erlang
 
