@@ -1,2 +1,45 @@
-Here is the documentation to generate an API client for different langauges. If you want to contribute to make it better, please click on the "Edit" button to update the documentation.
+Here is a list of API clients available in Swagger Codegen:
+```
+async-scala
+csharp
+cpprest
+dart
+flash
+go
+groovy
+java
+jaxrs-cxf-client
+javascript
+javascript-closure-angular
+jmeter
+nancyfx
+nodejs-server
+objc
+perl
+php
+python
+qt5cpp
+ruby
+scala
+swift
+swift3
+tizen
+typescript-angular2
+typescript-angular
+typescript-node
+typescript-fetch
+akka-scala
+CsharpDotNet2
+clojure
+haskell
+```
 
+For command line usage, use `-l` to specify the API client. e.g.
+```
+git clone https://github.com/swagger-api/swagger-codegen.git
+cd swagger-codegen
+mvn clean install
+java -jar modules/swagger-codegen-cli/target/swagger-codegen-cli.jar generate \
+-i modules/swagger-codegen/src/test/resources/2_0/petstore.yaml -l jaxrs-cxf-client \
+-o /var/tmp/swagger-codegen/jaxrs-cxf-client
+``` 
