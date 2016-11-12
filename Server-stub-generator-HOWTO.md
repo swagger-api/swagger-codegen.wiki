@@ -149,16 +149,20 @@ java -jar modules/swagger-codegen-cli/target/swagger-codegen-cli.jar generate \
 
 This Codegen only generate a minimalist server stub. You must add the CXF dependency to your classpath (eg: with Maven)
 
-#### Update (scheduled for 2.1.5):
+#### Update (scheduled for 2.2.2):
 This Codegen will generate a complete web application stub.
 
-* supports bean-validation-api annotations (currently not supported by CXF wadl2java...)
-* uses the CXF 3 Swagger2Feature for supplying the Swagger-API
-* provides test classes for each operation (using JAXRSClientFactory)
+The following features are supported using CLI-options:
+* add beanvalidation annotations
+* use the CXF3 Swagger2Feature for supplying a generated Swagger contract
+* include Swagger-UI as a web-jar 
+* use the CXF WADLGenerator for supplying a generated WADL contract
+* provide test classes for each operation (using JAXRSClientFactory)
 * configuration dependencies:
    * Jackson is used as provider (is already included as dependency of swagger-jaxrs)
    * Spring is used for configuration of CXF
-* configuration files for Jboss is included (jboss-web.xml)
+* use Spring-Boot for startup and  for integration testing
+* configuration file for Jboss is included (jboss-web.xml)
 
 #### CXF 2
 If you are using CXF v2.x, you must provided a custom ```ResourceComparator``` class. This class will help CXF to choose the good resource interface for mapping an incomming request. The default behavior of CXF v2.x is not correct when many resources interface have the same global path.
