@@ -94,7 +94,7 @@ java -jar modules/swagger-codegen-cli/target/swagger-codegen-cli.jar generate \
 java -jar modules/swagger-codegen-cli/target/swagger-codegen-cli.jar generate \
   -i http://petstore.swagger.io/v2/swagger.json \
   -l python-flask \
-  -o samples/server/petstore/flaskConnexion \
+  -o samples/server/petstore/flaskConnexion-python2 \
   -D supportPython2=true
 ```
 
