@@ -6,6 +6,7 @@ Here is the documentation to generate a server stub for a couple different frame
   - [PHP Slim](#php-slim)
   - [PHP Silex](#php-silex)
   - [Python Flask (Connexion)](#python-flask-connexion)
+  - [Python2 Flask (Connexion)](#python2-flask-connexion)
   - [Ruby on Rails5](#ruby-on-rails-5)
   - [Ruby Sinatra](#ruby-sinatra)
   - [Scala Scalatra](#scala-scalatra)
@@ -85,6 +86,16 @@ java -jar modules/swagger-codegen-cli/target/swagger-codegen-cli.jar generate \
   -i http://petstore.swagger.io/v2/swagger.json \
   -l python-flask \
   -o samples/server/petstore/flaskConnexion
+```
+
+### Python2 Flask (Connexion)
+
+```
+java -jar modules/swagger-codegen-cli/target/swagger-codegen-cli.jar generate \
+  -i http://petstore.swagger.io/v2/swagger.json \
+  -l python-flask \
+  -o samples/server/petstore/flaskConnexion \
+  -D supportPython2=true
 ```
 
 ### Ruby On Rails 5
