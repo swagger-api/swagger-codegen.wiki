@@ -2,7 +2,7 @@ Here is a list of API clients available in Swagger Codegen:
 ```
 async-scala
 csharp
-cpprest
+cpprest (C++, https://github.com/Microsoft/cpprestsdk)
 dart
 flash
 go
