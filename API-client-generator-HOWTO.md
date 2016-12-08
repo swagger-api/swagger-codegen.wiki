@@ -18,7 +18,7 @@ objc
 perl
 php
 python
-qt5cpp
+qt5cpp (C++, https://www.qt.io/)
 ruby
 scala
 swift
