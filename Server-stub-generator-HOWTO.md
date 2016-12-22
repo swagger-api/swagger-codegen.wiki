@@ -38,11 +38,29 @@ java -jar modules/swagger-codegen-cli/target/swagger-codegen-cli.jar generate \
 ### Node.js
 
 ```
+git clone https://github.com/swagger-api/swagger-codegen
+cd swagger-codegen
+mvn clean package
 java -jar modules/swagger-codegen-cli/target/swagger-codegen-cli.jar generate \
   -i http://petstore.swagger.io/v2/swagger.json \
   -l nodejs-server \
   -o samples/server/petstore/nodejs
 ```
+
+#### To enable Google Cloud Function
+
+```
+git clone https://github.com/swagger-api/swagger-codegen
+cd swagger-codegen
+mvn clean package
+java -jar modules/swagger-codegen-cli/target/swagger-codegen-cli.jar generate \
+  -i http://petstore.swagger.io/v2/swagger.json \
+  -l nodejs-server --additional-properties=googleCloudFunctions=true \
+  -o samples/server/petstore/nodejs-google-cloud-function
+```
+
+https://cloud.google.com/functions/docs/quickstart is a good starting point on how to deploy the generated code. 
+
 ### PHP Lumen
 
 ```
