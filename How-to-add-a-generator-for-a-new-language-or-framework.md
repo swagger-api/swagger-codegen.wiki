@@ -21,4 +21,6 @@ If you need any assistance, please open a [ticket](https://github.com/swagger-ap
  * [ ] Auto-generated README.md to explain the usage of the SDK
  * [ ] DocString for methods and models
 
+For new generator naming, we prefer [snake_case](https://en.wikipedia.org/wiki/Snake_case), e.g. `swift3` instead of `Swift3`, `erlang-server` instead of `ErlangServer`.
+
 **This is not to say all the above is a must in order for the new generator to be added. If you need help implementing the above, please open a [ticket](https://github.com/swagger-api/swagger-codegen/issues) and we'll help on that**
