@@ -20,14 +20,14 @@ If you need any assistance, please open a [ticket](https://github.com/swagger-ap
 
 ### Checklist (a list of items we look for in the new generator):
 * Tests Cases
- * [ ] Shell script under ./bin/ to generate Petstore sample
- * [ ] Windows batch file under .\bin\windows\ to generate Petstore sample
+ * [ ] Shell script under `./bin/` to generate Petstore sample
+ * [ ] Windows batch file under `.\bin\windows\` to generate Petstore sample
  * [ ] Unit testing for Petstore sample (e.g. [unit tests for PHP Petstore SDk](https://github.com/swagger-api/swagger-codegen/tree/master/samples/client/petstore/php/SwaggerClient-php/tests))
  * [ ] A simple test script/app to test Petstore (e.g. [test.php](https://github.com/swagger-api/swagger-codegen/blob/master/samples/client/petstore/php/test.php)) to serve as a starting point for developers to easily play with the auto-generated SDK
 * Documentation
- * [ ] Auto-generated README.md to explain the usage of the SDK
+ * [ ] Auto-generated `README.md` to explain the usage of the SDK
  * [ ] DocString for methods and models
 
-For new generator naming, we prefer [snake_case](https://en.wikipedia.org/wiki/Snake_case), e.g. `swift3` instead of `Swift3`, `erlang-server` instead of `ErlangServer`.
+For new generator naming, we prefer [kebab-case](https://en.wikipedia.org/wiki/Letter_case#Special_case_styles), e.g. `swift3` instead of `Swift3`, `erlang-server` instead of `ErlangServer`.
 
 **This is not to say all the above is a must in order for the new generator to be added. If you need help implementing the above, please open a [ticket](https://github.com/swagger-api/swagger-codegen/issues) and we'll help on that**
