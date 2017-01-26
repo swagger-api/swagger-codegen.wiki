@@ -2,7 +2,14 @@
 
 To add an API client generator for a new language (e.g. Go), we would recommend going through the following PR as a starting point:
 
-- [[Go] Add Go API client generator #1747](https://github.com/swagger-api/swagger-codegen/pull/1747)
+- [[Go] Add Go API client generator #1747](https://github.com/swagger-api/swagger-codegen/pull/1747). 
+
+    Here is a summary of the changes:
+    - Add [`modules/swagger-codegen/src/main/java/io/swagger/codegen/languages/GoClientCodegen.java`](https://github.com/wing328/swagger-codegen/blob/20e531d6dd0a8ed71d1b8cab62ad869f56f700bc/modules/swagger-codegen/src/main/java/io/swagger/codegen/languages/GoClientCodegen.java) which extends `DefaultCodegen`. It configures the language codegen, sets `templateDir = "go"` which is used to locate the codegen's mustache templates, adds the template files `api.mustache` and `models.mustache` (see below), and adds the language CLI option. Change as necessary for your language.
+    - Add the class to [`modules/swagger-codegen/src/main/resources/META-INF/services/io.swagger.codegen.CodegenConfig`](https://github.com/wing328/swagger-codegen/blob/20e531d6dd0a8ed71d1b8cab62ad869f56f700bc/modules/swagger-codegen/src/main/resources/META-INF/services/io.swagger.codegen.CodegenConfig) 
+    - Add a [`modules/swagger-codegen/src/main/resources/go/README.mustache`](https://github.com/wing328/swagger-codegen/blob/20e531d6dd0a8ed71d1b8cab62ad869f56f700bc/modules/swagger-codegen/src/main/resources/go/README.mustache)
+    - Add the [`modules/swagger-codegen/src/main/resources/go/api.mustache`](https://github.com/wing328/swagger-codegen/blob/20e531d6dd0a8ed71d1b8cab62ad869f56f700bc/modules/swagger-codegen/src/main/resources/go/api.mustache) and [modules/swagger-codegen/src/main/resources/go/model.mustache](https://github.com/wing328/swagger-codegen/blob/20e531d6dd0a8ed71d1b8cab62ad869f56f700bc/modules/swagger-codegen/src/main/resources/go/model.mustache)
+    - Add samples in `samples/client/petstore/go` and `.sh` and `.bat` scripts to generate the samples
 
 To add a server stub generator for a new framework (e.g. Haskell Servant), please go through the following PRs:
 
