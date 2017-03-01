@@ -44,6 +44,12 @@ Ref: https://github.com/OAI/OpenAPI-Specification/blob/master/versions/2.0.md#ta
 
 Please refer to https://github.com/swagger-api/swagger-codegen#bringing-your-own-models
 
+### What does https://editor.swagger.io leverage Swagger Codegen for code generation?
+
+https://editor.swagger.io submits HTTP request to https://generator.swagger.io (part of Swagger Codegen project) to generate code.
+
+https://generator.swagger.io ususally runs the latest [stable version](https://github.com/swagger-api/swagger-codegen/releases) (not latest master). To use the latest master of Swagger Codegen, you will have to clone the project and build the JAR locally. [Getting Started](https://github.com/swagger-api/swagger-codegen#getting-started) is a good starting point.
+
 ## git
 
 ### How can I rebase my PR on the latest master?
