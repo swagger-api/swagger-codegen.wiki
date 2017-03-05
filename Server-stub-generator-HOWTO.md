@@ -215,8 +215,25 @@ This is no longer necessary if you are using CXF >=v3.x
 java -jar modules/swagger-codegen-cli/target/swagger-codegen-cli.jar generate \
   -i http://petstore.swagger.io/v2/swagger.json \
   -l jaxrs-resteasy \
-  -o samples/server/petstore/jaxrs-resteasy
+  -o samples/server/petstore/jaxrs-resteasy/default
 ```
+
+### Java JAX-RS (Resteasy) for Jboss EAP
+Since 2.2.2
+
+```
+java -jar modules/swagger-codegen-cli/target/swagger-codegen-cli.jar generate \
+  -i http://petstore.swagger.io/v2/swagger.json \
+  -l jaxrs-resteasy-eap \
+  -o samples/server/petstore/jaxrs-resteasy/eap
+```
+
+#### Features:
+The following features are supported using CLI-options:
+* This language will generate separate impl/interfaces.
+* add beanvalidation annotations / use automatic serverside beanvalidation
+* use the Resteasy SwaggerFeature for supplying a generated Swagger contract
+* configuration file for Jboss is included (jboss-web.xml)
 
 ### Java JAX-RS (Apache CXF framework on Java EE server supporting CDI)        
 
