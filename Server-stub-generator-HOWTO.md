@@ -178,11 +178,11 @@ java -jar modules/swagger-codegen-cli/target/swagger-codegen-cli.jar generate \
 
 This Codegen only generate a minimalist server stub. You must add the CXF dependency to your classpath (eg: with Maven)
 
-#### Update (scheduled for 2.2.2):
+#### Features since release 2.2.2:
 This Codegen will generate a complete web application stub.
 
 The following features are supported using CLI-options:
-* add beanvalidation annotations
+* add beanvalidation annotations / use automatic serverside beanvalidation
 * use the CXF3 Swagger2Feature for supplying a generated Swagger contract
 * include Swagger-UI as a web-jar 
 * use the CXF WADLGenerator for supplying a generated WADL contract
