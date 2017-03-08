@@ -249,16 +249,16 @@ java -jar modules/swagger-codegen-cli/target/swagger-codegen-cli.jar generate \
 ```
 java -jar modules/swagger-codegen-cli/target/swagger-codegen-cli.jar generate \
   -i http://petstore.swagger.io/v2/swagger.json \
-  -l spring-mvc \
+  -l spring --library spring-mvc\
   -o samples/server/petstore/spring-mvc
 ```
 
 ### Java SpringBoot
-
+`spring` generator uses `SpringBoot` as the default library
 ```
 java -jar modules/swagger-codegen-cli/target/swagger-codegen-cli.jar generate \
   -i http://petstore.swagger.io/v2/swagger.json \
-  -l springboot \
+  -l spring \
   -o samples/server/petstore/springboot
 ```
 
