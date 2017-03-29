@@ -83,7 +83,17 @@ Please refer to https://help.github.com/articles/changing-author-info/ or you ca
 
 Yes, http://www.alexkras.com/19-git-tips-for-everyday-use/
 
+### How can I submit a PR to fix bugs or make enhancements?
 
+Visit https://github.com/swagger-api/swagger-codegen and then click on the "Fork" button in the upper right corner. Then in your local machine, run the following (assuming your github ID is "your_user_id")
+
+1) git clone https://github.com/your_user_id/swagger-codegen.git
+2) cd swagger-codegen
+3) git checkout -b fix_issue9999
+4) make changes
+5) git commit -a (you may need to use `git add filename` to add new files)
+6) git push origin fix_issue9999
+7) Visit https://github.com/swagger-api/swagger-codegen in your browser and click on the button to file a new PR based on fix_issue9999
 
 ## Generator Service
 https://generator.swagger.io/
