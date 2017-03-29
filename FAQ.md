@@ -58,7 +58,16 @@ Please add `-Dio.swagger.parser.util.RemoteUrl.trustAll=true` when generating th
 
 ### How can I rebase my PR on the latest master?
 
-Please refer to http://rypress.com/tutorials/git/rebasing
+Please refer to http://rypress.com/tutorials/git/rebasing, or follow the steps below (assuming the branch for the PR is "fix_issue_9999"):
+
+1. git checkout master
+2. git pull upstream master (assuming `upstream` is pointing to the official repo)
+3. git checkout fix_issue_9999
+4. git rebase master
+5. Resolve merge conflicts, if any, and run "git commit -a"
+6. Rebase done (you may need to add --force when doing `git push`)
+
+(To setup `upstream` pointing to the official repo, please run `git remote add upstream  https://github.com/swagger-api/swagger-samples.git`)
 
 ### How can I update commits that are not linked to my Github account?
 
