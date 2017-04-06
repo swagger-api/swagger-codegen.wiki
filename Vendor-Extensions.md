@@ -1,5 +1,7 @@
 ## Here is a list of [vendor extensions](https://github.com/OAI/OpenAPI-Specification/blob/master/versions/2.0.md#specification-extensions) used by different generators.
 
+The list may not be up-to-date so the best way is to look for "x-" in the mustache templates.
+
 (All examples are in YAML format)
 
 ### ObjC
