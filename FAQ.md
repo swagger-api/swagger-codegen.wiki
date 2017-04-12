@@ -8,6 +8,7 @@
  - [C#](#c-sharp)
  - [Objective-C](#objective-c)
  - [Swift](#swift)
+ - [TypeScript](#typescript)
 
 ## GENERAL
 
@@ -254,3 +255,15 @@ git clone https://github.com/swagger-api/swagger-codegen.git
 cd swagger-codegen/samples/client/petstore/swift/promisekit/SwaggerClientTests
 mvn integration-test
 ```
+
+## TypeScript
+
+### The JSON response failed to deserialize properly into the object due to change in variable naming (snake_case to camelCase). Is there any way to keep the original naming?
+
+Yes, please use the following option when generating TypeScript clients:
+```
+	modelPropertyNaming
+	    Naming convention for the property: 'camelCase', 'PascalCase', 'snake_case' and 'original', which keeps the original name (Default: camelCase)
+```
+
+
