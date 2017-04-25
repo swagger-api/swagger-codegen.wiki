@@ -2,6 +2,7 @@
 - [Mustache template variables in the operation](#mustache-template-variables-in-the-operation)
 - [Usage](#usage)
 - [Tips](#tips)
+- [Explanations](#explanations)
 
 ## Mustache template variables in the model 
 
@@ -164,4 +165,12 @@ To access the first or last element in a list
 {{#vars}}{{#-first}} this is the first element {{.}} {{/-first}}{{/vars}}
 {{#vars}}{{#-last}} this is the last element {{.}} {{/-last}}{{/vars}}
 ```
+## Explanations
 
+Here are the explanations for some of the mustache tags:
+
+- **complexType**: stores the name of the model (e.g. Pet) 
+- **isContainer**: true if the parameter or property is an array or a map.
+- **isPrimitiveType**: true if the parameter or property type is a primitive type (e.g. string, integer, etc) as defined in the spec.
+
+Please feel free to update the list above with more tags. For any question, please open an issue.
