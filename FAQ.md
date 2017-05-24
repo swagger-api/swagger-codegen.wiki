@@ -49,7 +49,7 @@ Please refer to https://github.com/swagger-api/swagger-codegen#bringing-your-own
 
 https://editor.swagger.io submits HTTP request to https://generator.swagger.io (part of Swagger Codegen project) to generate code.
 
-https://generator.swagger.io ususally runs the latest [stable version](https://github.com/swagger-api/swagger-codegen/releases/latest) (not latest master). To use the latest master of Swagger Codegen, you will have to clone the project and [build the JAR locally](https://github.com/swagger-api/swagger-codegen#getting-started) or use [docker](https://github.com/swagger-api/swagger-codegen#public-pre-built-docker-images).
+https://generator.swagger.io usually runs the latest [stable version](https://github.com/swagger-api/swagger-codegen/releases/latest) (not latest master). To use the latest master of Swagger Codegen, you will have to clone the project and [build the JAR locally](https://github.com/swagger-api/swagger-codegen#getting-started) or use [docker](https://github.com/swagger-api/swagger-codegen#public-pre-built-docker-images).
 
 ### Is there a way to disable certificate verification?
 
