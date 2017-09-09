@@ -256,6 +256,12 @@ cd swagger-codegen/samples/client/petstore/swift/promisekit/SwaggerClientTests
 mvn integration-test
 ```
 
+### Is Swift (2.x) generator still actively maintained?
+
+No, please use `swift3` or `swift4` generator instead as we want to focus on Swift 3.x, 4.x.
+
+Ref: https://github.com/swagger-api/swagger-codegen/issues/4098#issuecomment-328142793
+
 ## TypeScript
 
 ### The JSON response failed to deserialize properly into the object due to change in variable naming (snake_case to camelCase). Is there any way to keep the original naming?
