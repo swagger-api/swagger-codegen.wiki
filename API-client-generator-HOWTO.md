@@ -23,6 +23,7 @@ ruby
 scala
 swift
 swift3
+swift4
 tizen
 typescript-angular2
 typescript-angular
