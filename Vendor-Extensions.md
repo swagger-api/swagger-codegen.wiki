@@ -8,7 +8,7 @@ The list may not be up-to-date so the best way is to look for "x-" in the mustac
 #### x-objc-operationId
 
 To customize the method name, you can provide a different name in x-objc-operationId, e.g.
-```
+```yaml
 summary: Add a new pet to the store
 description: ''
 operationId: addPet
@@ -19,7 +19,7 @@ x-objc-operationId: CreateNewPet
 #### x-accepts
 
 A single `Accepts` value as the Feign API client needs a single value for `Accepts` header, e.g.
-```
+```yaml
 consumes:
   - application/json
   - application/xml
@@ -29,7 +29,7 @@ x-accepts: application/json
 #### x-content-type
 
 A single "Content-Type" value as the Feign API client needs a single value for `Content-Type` header, e.g.
-```
+```yaml
 produces:
   - application/xml
   - application/json
