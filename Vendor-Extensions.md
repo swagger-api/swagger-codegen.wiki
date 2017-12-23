@@ -28,7 +28,7 @@ x-accepts: application/json
 
 #### x-content-type
 
-A single "Content-Type" value as the Feign API client needs a single vlaue for `Content-Type` header, e.g.
+A single "Content-Type" value as the Feign API client needs a single value for `Content-Type` header, e.g.
 ```
 produces:
   - application/xml
@@ -36,4 +36,18 @@ produces:
 x-content-type: application/json
 ```
 
+### Rust-server
 
+#### x-responseId
+
+Each response may specify a unique `x-responseId`. `rust-server` will use this to name the corresponding enum variant in the code. e.g.
+
+```yaml
+paths:
+  /ping:
+    get:
+      responses:
+        200:
+          description: OK
+          x-responseId: Pong
+```
