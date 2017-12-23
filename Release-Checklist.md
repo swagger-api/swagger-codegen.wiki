@@ -13,3 +13,4 @@
 - update Homebrew formula to use the latest version, e.g. https://github.com/Homebrew/homebrew-core/pull/15675
 - update https://generator.swagger.io to run the latest version of Swagger Codegen
 - add tag (e.g. 2.3.0) to docker image in Docker Hub
+- update [milestones](https://github.com/swagger-api/swagger-codegen/milestones)
