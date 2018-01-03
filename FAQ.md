@@ -78,6 +78,13 @@ java -jar modules/swagger-codegen-cli/target/swagger-codegen-cli.jar generate \
   -l ruby -o /var/tmp/ruby_api_client/
 ``` 
 
+### What are some of the use cases of the server generators (e.g. Java Spring, C# NancyFx)?
+
+Besides generating the server code as a starting point to implement the API backend, here are some use cases of the server generators:
+
+1. prototyping - one can generate the server code and have a functional API backend very quickly to try different things or features.
+2. mocking - easily provide an API backend for mocking based on the `examples` field defined in the response object.
+3. migration - let's say one wants to migrate an API backend from Ruby on Rails to Java Spring. The server generator can save a lot of time in implementating and verifying each endpoint in the new API backend.
 
 
 
