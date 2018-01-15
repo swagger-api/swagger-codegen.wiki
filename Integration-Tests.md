@@ -8,10 +8,10 @@ To identify API client or server stub tests with pom.xml, run `find samples -nam
 
 | *CI* | *Config* | *Tests covered* |
 |------|----------|-----------------|
-| Travis | [.travis.yml](https://github.com/swagger-api/swagger-codegen/blob/master/.travis.yml) | Ruby, Swift, Swift3, JavaScript, Python,TypeScript, Scalatra |
+| Travis | [.travis.yml](https://github.com/swagger-api/swagger-codegen/blob/master/.travis.yml) | Ruby, Swift, Swift3, JavaScript, Python,TypeScript, Go |
 | Shippable | [shippable.yml](https://github.com/swagger-api/swagger-codegen/blob/master/shippable.yml) | Mustache templates, Elixir |
 | AppVeyor | [appveyor.yml](https://github.com/swagger-api/swagger-codegen/blob/master/appveyor.yml) | C# (clients)|
-| CircleCI | [circle.yml](https://github.com/swagger-api/swagger-codegen/blob/master/circle.yml) | Go, Clojure, Java (clients, servers), Scala |
+| CircleCI | [circle.yml](https://github.com/swagger-api/swagger-codegen/blob/master/circle.yml) | Clojure, Java (clients, servers), Scala, Kotlin with JDK7, JDK8 |
 
 
 ## How to add integration tests for new Petstore samples?
