@@ -1,10 +1,11 @@
 ## Before Release
 
-- Review [milestones](https://github.com/swagger-api/swagger-codegen/milestones) to ensure there's no outstanding issues/PRs that need to be urgently addressed before the release.
+- Review [milestones](https://github.com/swagger-api/swagger-codegen/milestones) to ensure there are no outstanding issues/PRs that need to be urgently addressed before the release.
 
 ## Release
 
-- update core versions (e.g. [#4889](https://github.com/swagger-api/swagger-codegen/pull/4889))
+- update core, parser versions (e.g. [#4889](https://github.com/swagger-api/swagger-codegen/pull/4889)), if needed
+- push the JAR to maven repository
 
 ## After Release
 
