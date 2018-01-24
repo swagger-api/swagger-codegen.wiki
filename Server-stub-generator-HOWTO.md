@@ -93,7 +93,7 @@ cd swagger-codegen
 mvn clean package
 java -jar modules/swagger-codegen-cli/target/swagger-codegen-cli.jar generate \
   -i http://petstore.swagger.io/v2/swagger.json \
-  -l silex-PHP \
+  -l php-silex \
   -o samples/server/petstore/silex
 ```
 
