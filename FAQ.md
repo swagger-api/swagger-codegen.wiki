@@ -18,7 +18,7 @@ For tiny release (e.g. 2.1.5 to 2.1.6), it will take roughly 3 to 4 months.
 
 For minor release (e.g. 2.1.6 to 2.2.0), it will take roughly 4 to 6 months, depending on the features/bug fixes included in the minor release.
 
-For major release, it should probably take more than 6 months.
+For major releases, it should probably take more than 6 months.
 
 ### How to debug Swagger Codegen?
 
@@ -63,7 +63,7 @@ For example, to skip `git_push.sh`, one can create a file named `.swagger-codege
 
 ### How can I customize the template to add header/footer to the auto-generated code?
 
-You can use the `-t` option with the customised templates. Here is an example adding header/footer to Ruby templates.
+You can use the `-t` option with the customized templates. Here is an example adding header/footer to Ruby templates.
 
 1. git clone https://github.com/swagger-api/swagger-codegen
 2. cd swagger-codegen
@@ -84,9 +84,15 @@ Besides generating the server code as a starting point to implement the API back
 
 1. prototyping - one can generate the server code and have a functional API backend very quickly to try different things or features.
 2. mocking - easily provide an API backend for mocking based on the `examples` field defined in the response object.
-3. migration - let's say one wants to migrate an API backend from Ruby on Rails to Java Spring. The server generator can save a lot of time in implementating and verifying each endpoint in the new API backend.
+3. migration - let's say one wants to migrate an API backend from Ruby on Rails to Java Spring. The server generator can save a lot of time in implementing and verify each endpoint in the new API backend.
 
+### I just submitted a PR but the CI (continuous integration) tests failed. Do you know what's wrong?
 
+Please do the following:
+
+1. Click on the failed tests and check the log to see what's causing the errors.
+2. If it's related to connection timeout in downloading dependencies, please restart the CI jobs (which can be done by closing and reopening the PR)
+3. 
 
 
 ## git
@@ -127,7 +133,7 @@ Visit https://github.com/swagger-api/swagger-codegen and then click on the "Fork
 ## Generator Service
 https://generator.swagger.io/
 
-The API is split in to two sections: client and server. The endpoints under client are meant for generating code to consume an API. The endpoints under server are meant for generating code to run the API itself (server stubs etc).
+The API is split into two sections: client and server. The endpoints under client are meant for generating code to consume an API. The endpoints under server are meant for generating code to run the API itself (server stubs etc).
 
 Each section has 4 endpoints
 * Get a list of languages/frameworks that you can generate code for
