@@ -55,6 +55,20 @@ The `processOpts()` method needs to reads the value and to set the appropriate `
          }
 ```
 
+##### TemplateFiles maps manipulation
+
+In `AbstractJavaCodegen`, following block was moved from the constructor to `processOpts()`: 
+
+```
+modelTemplateFiles.put("model.mustache", ".java");
+apiTemplateFiles.put("api.mustache", ".java");
+apiTestTemplateFiles.put("api_test.mustache", ".java");
+modelDocTemplateFiles.put("model_doc.mustache", ".md");
+apiDocTemplateFiles.put("api_doc.mustache", ".md");
+```
+
+Some sub-class of `AbstractJavaCodegen` perform additional modifications on those maps. The corresponding code should also be moved from the constructor to the `processOpts()` options
+
 ### Mustache Templates
 
 Create code generator templates. Keep in mind that these templates now work with handlebars.
