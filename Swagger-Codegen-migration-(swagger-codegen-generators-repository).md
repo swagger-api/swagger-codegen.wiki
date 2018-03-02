@@ -96,8 +96,16 @@ Add a `@Deprecated` mention on the old classes, and precise in the Javadoc where
 public class JavaClientCodegen extends ...
 ```
 
-Remove the old generators from the service registry of the `swagger-codegen` module.
-Path: [`/modules/swagger-codegen/src/main/resources/META-INF/services/io.swagger.codegen.CodegenConfig`](https://github.com/swagger-api/swagger-codegen/blob/3.0.0/modules/swagger-codegen/src/main/resources/META-INF/services/io.swagger.codegen.CodegenConfig) (`3.0.0` branch). 
+Have a look at the tests scripts:
+
+* `*.sh` in the [`/bin`](https://github.com/swagger-api/swagger-codegen/tree/3.0.0/bin)
+* `*.bat` in the [`/bin/windows`](https://github.com/swagger-api/swagger-codegen/tree/3.0.0/bin/windows)
+
+Find the one testing your generator (you can search for “-l xxx” where xxx is the name of your language)
+
+The java command there needs to be uncommented in order to activate the test back.
+The arguments might need to be updated.
+
 
 ## Work in progress
 
