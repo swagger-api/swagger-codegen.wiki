@@ -79,6 +79,15 @@ In the new project, we do not like to depend from guava anymore. See [swagger-co
 
 ...
 
+##### Replace system properties with custom arguments
+
+Reference issue [swagger-codegen-generators/#27](https://github.com/swagger-api/swagger-codegen-generators/issues/27)
+See [commit dac94a7](https://github.com/swagger-api/swagger-codegen-generators/commit/dac94a7f402a1fa9392efabb817a07a6d674f626) for an example.
+
+TODO: improve description
+
+
+
 ### Mustache Templates
 
 Create code generator templates. Keep in mind that these templates now work with handlebars.
