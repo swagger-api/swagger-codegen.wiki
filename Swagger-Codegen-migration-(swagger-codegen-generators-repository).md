@@ -69,6 +69,16 @@ apiDocTemplateFiles.put("api_doc.mustache", ".md");
 
 Some sub-class of `AbstractJavaCodegen` perform additional modifications on those maps. The corresponding code should also be moved from the constructor to the `processOpts()` options
 
+##### Remove guava elements
+
+In the new project, we do not like to depend from guava anymore. See [swagger-codegen-generators/#5](https://github.com/swagger-api/swagger-codegen-generators/issues/5).
+
+* `ImmutableMap` => `Collections.singletonMap(.., ..)` or `Collections.unmodifiableMap(..)`
+* `ImmutableList` => `Collections.singletonList(.., ..)` or `Collections.unmodifiableList(..)`
+* `com.google.common.base.Function` => `java.util.Function` & lambda
+
+...
+
 ### Mustache Templates
 
 Create code generator templates. Keep in mind that these templates now work with handlebars.
