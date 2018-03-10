@@ -55,6 +55,9 @@ The `processOpts()` method needs to reads the value and to set the appropriate `
          }
 ```
 
+> TODO: this snippet might change with [swagger-codegen/#7721](https://github.com/swagger-api/swagger-codegen/issues/7721), follow discussion there.
+ 
+
 ##### TemplateFiles maps manipulation
 
 In `AbstractJavaCodegen`, following block was moved from the constructor to `processOpts()`: 
