@@ -91,7 +91,39 @@ Possible values: {{#enumVars}}{{{value}}} ({{#is ../../this 'integer'}}INTEGER T
 ```
 
 #### Custom delimiters
-A solution is requested for custom delimiters. See: [swagger-codegen-generators/#33](https://github.com/swagger-api/swagger-codegen-generators/issues/33).
+
+In Mustache, it was possible to set custom delimiters. Example ([source](https://github.com/janl/mustache.js/#setting-in-templates)):
+
+```
+{{ default_tags }}
+{{=<% %>=}}
+<% erb_style_tags %>
+<%={{ }}=%>
+{{ default_tags_again }}
+```
+
+Explanation:
+
+* On the first and last line the default delimiters `{{` and `}}` are used.
+* Line 2 indicates that `<%` and `%>` should be used instead of  `{{` and `}}`.
+* Line 3 uses the custom delimiters
+* Line 4 indicates that `{{` and `}}` should be set instead of `<%` and `%>`.
+
+This do not seems to work with handlebars. The `braces` helper needs to be used.
+
+Example in swagger templates (example from [`/modules/swagger-codegen/src/main/htmlDocs2/sample_js.mustache`](https://github.com/swagger-api/swagger-codegen/blob/master/modules/swagger-codegen/src/main/resources/htmlDocs2/sample_js.mustache#L22)).
+
+Mustache: 
+
+```
+...some text.. {{=< >=}}{<&dataType>}<={{ }}=> .. and more .......
+```
+
+But this does'nt work with handlebar java:
+
+```
+...some text.. {{braces "left"}}{{&dataType}}{{braces "right"}} .. and more .......
+```
 
 ---
 
