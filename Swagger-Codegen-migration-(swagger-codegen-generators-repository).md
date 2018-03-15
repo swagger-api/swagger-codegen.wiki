@@ -131,10 +131,11 @@ The arguments might need to be updated.
 
 ## Work in progress
 
-* `html` and `dynamic-html` => [Pull Request #26](https://github.com/swagger-api/swagger-codegen-generators/pull/35/)
+* `html2` [Pull Request #41](https://github.com/swagger-api/swagger-codegen-generators/pull/41)
 * Kotlin => [Pull Request #26](https://github.com/swagger-api/swagger-codegen-generators/pull/26/)
 * Php => [Pull Request #14](https://github.com/swagger-api/swagger-codegen-generators/pull/14).
 
 Done:
 
 * JaxRS => [Pull Request #29](https://github.com/swagger-api/swagger-codegen-generators/pull/29/), Discussion in [Issue 7622](https://github.com/swagger-api/swagger-codegen/issues/7622).
+* `html` and `dynamic-html` => [Pull Request #26](https://github.com/swagger-api/swagger-codegen-generators/pull/35/)
