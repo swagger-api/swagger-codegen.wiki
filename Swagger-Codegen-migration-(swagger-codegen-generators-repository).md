@@ -36,6 +36,10 @@ Example:
 * Classes for Java code generation: `io.swagger.codegen.languages.java`
 * Classes for PHP code generation:  `io.swagger.codegen.languages.php`
 
+##### Top level class
+
+The new top level class is `DefaultCodegenConfig` (from the `swagger-codegen-generators` module) instead of `DefaultCodegen` (from the `swagger-codegen`)
+
 ##### Template Version handling
 
 A new member `templateVersion` was added in `DefaultCodegenConfig`. Of course there is also a getter: `getTemplateVersion()`
