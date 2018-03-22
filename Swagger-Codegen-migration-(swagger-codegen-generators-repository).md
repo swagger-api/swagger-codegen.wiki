@@ -86,6 +86,14 @@ In the new project, we do not like to depend from guava anymore. See [swagger-co
 
 ...
 
+##### Remove fields declaration hiding another field or variable
+
+Having field declarations that hides another field or variable is in my opinion a bad practice in java. Name shadowing can cause subtle errors and should be avoided.
+
+See: [Pull Request #40](https://github.com/swagger-api/swagger-codegen-generators/pull/40/)
+
+You can configure your IDE to detect those problems for you.
+
 ##### Replace system properties with custom arguments
 
 Reference issue [swagger-codegen-generators/#27](https://github.com/swagger-api/swagger-codegen-generators/issues/27)
