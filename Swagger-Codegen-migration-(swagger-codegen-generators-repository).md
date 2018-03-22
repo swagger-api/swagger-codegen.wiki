@@ -40,6 +40,12 @@ Example:
 
 The new top level class is `DefaultCodegenConfig` (from the `swagger-codegen-generators` module) instead of `DefaultCodegen` (from the `swagger-codegen`)
 
+##### Naming convention
+
+Some classes have the suffix: `Generator`. In order to keep consistency all migrated generators use `Codegen` as suffix.
+
+Example: `StaticHtmlGenerator` => `StaticHtmlCodegen`
+
 ##### Template Version handling
 
 A new member `templateVersion` was added in `DefaultCodegenConfig`. Of course there is also a getter: `getTemplateVersion()`
