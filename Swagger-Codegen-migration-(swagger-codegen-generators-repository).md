@@ -134,6 +134,7 @@ The arguments might need to be updated.
 * `html2` [Pull Request #41](https://github.com/swagger-api/swagger-codegen-generators/pull/41)
 * Kotlin => [Pull Request #26](https://github.com/swagger-api/swagger-codegen-generators/pull/26/)
 * Php => [Pull Request #14](https://github.com/swagger-api/swagger-codegen-generators/pull/14).
+* Scala (akka-http) => No pull request yet (coming soon), [discuss here](https://github.com/swagger-api/swagger-codegen-generators/issues/45)
 
 Done:
 
