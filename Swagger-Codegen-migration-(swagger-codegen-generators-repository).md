@@ -82,6 +82,28 @@ apiDocTemplateFiles.put("api_doc.mustache", ".md");
 
 Some sub-class of `AbstractJavaCodegen` perform additional modifications on those maps. The corresponding code should also be moved from the constructor to the `processOpts()` options
 
+
+##### Package Name handling
+
+In the super class `DefaultCodegenConfig` the package hanlding was changed in `processOpts()` to ensure that the values can be set with the setter (example: `config.setModelPackage("xyz.company.example.model")`) or with the `additionalProperties` map (example: `config.additionalProperties().put(CodegenConstants.MODEL_PACKAGE, "xyz.company.example.model")`). => See [#55](https://github.com/swagger-api/swagger-codegen-generators/issues/55).
+
+If your generator also manipulate the package names (`modelPackage`, `apiPackage` ...) you might need to move your custom logic for the super call (from `<2>` to  `<1>`):
+
+```
+@Override
+public void processOpts() {
+
+    // <1> custom handling, that needs to be made before the default handling.
+
+    super.processOpts();
+
+    // <2> other handling.
+}
+```
+
+See [commit 3e96e04](https://github.com/swagger-api/swagger-codegen-generators/commit/3e96e049a612051aa5e5abd91217124802be0c6d) for an example.
+
+
 ##### Remove guava elements
 
 In the new project, we do not like to depend from guava anymore. See [swagger-codegen-generators/#5](https://github.com/swagger-api/swagger-codegen-generators/issues/5).
