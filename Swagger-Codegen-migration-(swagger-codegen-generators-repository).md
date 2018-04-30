@@ -59,9 +59,9 @@ The `processOpts()` method needs to reads the value and to set the appropriate `
  
          String templateVersion = getTemplateVersion();
          if (StringUtils.isNotBlank(templateVersion)) {
-             embeddedTemplateDir = templateDir = String.format("%s/JavaInflector", templateVersion);
+             embeddedTemplateDir = templateDir = String.format("%s" + File.separator + "JavaInflector", templateVersion);
          } else {
-             embeddedTemplateDir = templateDir = String.format("%s/JavaInflector", DEFAULT_TEMPLATE_VERSION);
+             embeddedTemplateDir = templateDir = String.format("%s" + File.separator + "JavaInflector", DEFAULT_TEMPLATE_VERSION);
          }
 ```
 
