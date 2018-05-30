@@ -25,8 +25,8 @@ swift
 swift3
 swift4
 tizen
-typescript-angular2
 typescript-angular
+typescript-angularjs
 typescript-node
 typescript-fetch
 akka-scala
