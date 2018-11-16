@@ -30,7 +30,7 @@ typescript-angularjs
 typescript-node
 typescript-fetch
 akka-scala
-CsharpDotNet2
+csharp-dotnet2
 clojure
 haskell
 ```
