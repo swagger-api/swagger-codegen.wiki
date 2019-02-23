@@ -14,7 +14,7 @@ The main change that affects templates is that `is*`, `isNot*`, `has*`, `hasNot*
 
 #### Evaluate a path against its parent context
 
-Inside nested handlebars, in order to refer to the parent context, `../this` must be used instead fo `this`.
+Inside nested handlebars, in order to refer to the parent context, `../this` must be used instead of `this`.
 
 Complete example:
 
