@@ -6,4 +6,4 @@ For customizing the mustache template, you will find this [page](https://github.
 
 You can find more useful information under "Pages" on the right.
 
-Have fun!!
+Have fun!!!
