@@ -1,34 +1,38 @@
 Here is the documentation to generate a server stub for a couple different frameworks. If you want to contribute to make it better, please click on the "Edit" button to update the documentation.
 
+  - [ASP.NET Core 1.0](#aspnet-core-10)
   - [Erlang](#erlang)
-  - [Node.js](#nodejs)
-  - [PHP Lumen](#php-lumen)
-  - [PHP Slim](#php-slim)
-  - [PHP Silex](#php-silex)
-  - [Python Flask (Connexion)](#python-flask-connexion)
-  - [Python2 Flask (Connexion)](#python2-flask-connexion)
-  - [Ruby on Rails5](#ruby-on-rails-5)
-  - [Ruby Sinatra](#ruby-sinatra)
-  - [Scala Scalatra](#scala-scalatra)
-  - [Java JAX-RS 2.0 spec](#java-jax-rs-20-spec)
-  - [Java JAX-RS (Java JAX-RS (Jersey)](#java-jax-rs-jersey)
+  - [Go Server](#go-server)
+  - [Haskell Servant](#haskell-servant)
   - [Java JAX-RS (Apache CXF 2 / 3)](#java-jax-rs-apache-cxf-2--3)
+  - [Java JAX-RS (Apache CXF framework on Java EE server supporting CDI)](#java-jax-rs-apache-cxf-framework-on-java-ee-server-supporting-cdi)
+  - [Java JAX-RS (Java JAX-RS (Jersey)](#java-jax-rs-jersey)
   - [Java JAX-RS (Resteasy)](#java-jax-rs-resteasy)
-  - [Java JAX-RS (Apache CXF framework on Java EE server supporting CDI)](#java-jax-rs-apache-cxf-framework-on-java-ee-server-supporting-cdi)         
+  - [Java JAX-RS 2.0 spec](#java-jax-rs-20-spec)
+  - [Java MSF4J](#java-msf4j)
   - [Java Spring MVC](#java-spring-mvc)
   - [Java SpringBoot](#java-springboot)
   - [Java Undertow](#java-undertow)
-  - [Java MSF4J](#java-msf4j)
-  - [Haskell Servant](#haskell-servant)
-  - [ASP.NET Core 1.0](#aspnet-core-10)
-  - [Go Server](#go-server)
   - [NancyFX](#nancyfx-module)
+  - [Node.js](#nodejs)
+  - [PHP Lumen](#php-lumen)
+  - [PHP Silex](#php-silex)
+  - [PHP Slim](#php-slim)
+  - [Python Flask (Connexion)](#python-flask-connexion)
+  - [Python2 Flask (Connexion)](#python2-flask-connexion)
+  - [Ruby on Rails 5](#ruby-on-rails-5)
+  - [Ruby Sinatra](#ruby-sinatra)
+  - [Scala Scalatra](#scala-scalatra)
 
-## [List of server frameworks supported by Swagger Codegen](https://github.com/swagger-api/swagger-codegen/wiki/Server-stub-generator-HOWTO#list-of-server-frameworks-supported-by-swagger-codegen-1)
+[List of server frameworks supported by Swagger Codegen](https://github.com/swagger-api/swagger-codegen/wiki/Server-stub-generator-HOWTO#list-of-server-frameworks-supported-by-swagger-codegen-1)
+
+-------
 
 ### Erlang
 
 ```
+git clone https://github.com/swagger-api/swagger-codegen
+cd swagger-codegen
 java -jar modules/swagger-codegen-cli/target/swagger-codegen-cli.jar generate \
   -i http://petstore.swagger.io/v2/swagger.json \
   -l erlang-server \
@@ -59,7 +63,7 @@ java -jar modules/swagger-codegen-cli/target/swagger-codegen-cli.jar generate \
   -o samples/server/petstore/nodejs-google-cloud-function
 ```
 
-https://cloud.google.com/functions/docs/quickstart is a good starting point on how to deploy the generated code. 
+https://cloud.google.com/functions/docs/quickstart is a good starting point on how to deploy the generated code.
 
 ### PHP Lumen
 
@@ -100,6 +104,8 @@ java -jar modules/swagger-codegen-cli/target/swagger-codegen-cli.jar generate \
 ### Python Flask (Connexion)
 
 ```
+git clone https://github.com/swagger-api/swagger-codegen
+cd swagger-codegen
 java -jar modules/swagger-codegen-cli/target/swagger-codegen-cli.jar generate \
   -i http://petstore.swagger.io/v2/swagger.json \
   -l python-flask \
@@ -109,6 +115,8 @@ java -jar modules/swagger-codegen-cli/target/swagger-codegen-cli.jar generate \
 ### Python2 Flask (Connexion)
 
 ```
+git clone https://github.com/swagger-api/swagger-codegen
+cd swagger-codegen
 java -jar modules/swagger-codegen-cli/target/swagger-codegen-cli.jar generate \
   -i http://petstore.swagger.io/v2/swagger.json \
   -l python-flask \
@@ -119,6 +127,8 @@ java -jar modules/swagger-codegen-cli/target/swagger-codegen-cli.jar generate \
 ### Ruby On Rails 5
 
 ```
+git clone https://github.com/swagger-api/swagger-codegen
+cd swagger-codegen
 java -jar modules/swagger-codegen-cli/target/swagger-codegen-cli.jar generate \
   -i http://petstore.swagger.io/v2/swagger.json \
   -l rails5 \
@@ -128,6 +138,8 @@ java -jar modules/swagger-codegen-cli/target/swagger-codegen-cli.jar generate \
 ### Ruby Sinatra
 
 ```
+git clone https://github.com/swagger-api/swagger-codegen
+cd swagger-codegen
 java -jar modules/swagger-codegen-cli/target/swagger-codegen-cli.jar generate \
   -i http://petstore.swagger.io/v2/swagger.json \
   -l sinatra \
@@ -136,6 +148,8 @@ java -jar modules/swagger-codegen-cli/target/swagger-codegen-cli.jar generate \
 
 ### Scala Scalatra
 ```
+git clone https://github.com/swagger-api/swagger-codegen
+cd swagger-codegen
 java -jar modules/swagger-codegen-cli/target/swagger-codegen-cli.jar generate \
   -i http://petstore.swagger.io/v2/swagger.json \
   -l scalatra \
@@ -144,6 +158,8 @@ java -jar modules/swagger-codegen-cli/target/swagger-codegen-cli.jar generate \
 
 ### Java JAX-RS (2.0 Spec)
 ```
+git clone https://github.com/swagger-api/swagger-codegen
+cd swagger-codegen
 java -jar modules/swagger-codegen-cli/target/swagger-codegen-cli.jar generate \
   -i http://petstore.swagger.io/v2/swagger.json \
   -l jaxrs-spec \
@@ -153,6 +169,8 @@ java -jar modules/swagger-codegen-cli/target/swagger-codegen-cli.jar generate \
 ### Java JAX-RS (Jersey)
 The default use Jersey 2.x
 ```
+git clone https://github.com/swagger-api/swagger-codegen
+cd swagger-codegen
 java -jar modules/swagger-codegen-cli/target/swagger-codegen-cli.jar generate \
   -i http://petstore.swagger.io/v2/swagger.json \
   -l jaxrs \
@@ -161,6 +179,8 @@ java -jar modules/swagger-codegen-cli/target/swagger-codegen-cli.jar generate \
 
 To use Jersey 1.x:
 ```
+git clone https://github.com/swagger-api/swagger-codegen
+cd swagger-codegen
 java -jar modules/swagger-codegen-cli/target/swagger-codegen-cli.jar generate \
   -i http://petstore.swagger.io/v2/swagger.json \
   -l jaxrs --library=jersey1 \
@@ -170,6 +190,8 @@ java -jar modules/swagger-codegen-cli/target/swagger-codegen-cli.jar generate \
 ### Java JAX-RS (Apache CXF 2 / 3)
 
 ```
+git clone https://github.com/swagger-api/swagger-codegen
+cd swagger-codegen
 java -jar modules/swagger-codegen-cli/target/swagger-codegen-cli.jar generate \
   -i http://petstore.swagger.io/v2/swagger.json \
   -l jaxrs-cxf \
@@ -184,7 +206,7 @@ This Codegen will generate a complete web application stub.
 The following features are supported using CLI-options:
 * add beanvalidation annotations / use automatic serverside beanvalidation
 * use the CXF3 Swagger2Feature for supplying a generated Swagger contract
-* include Swagger-UI as a web-jar 
+* include Swagger-UI as a web-jar
 * use the CXF WADLGenerator for supplying a generated WADL contract
 * provide test classes for each operation (using JAXRSClientFactory)
 * configuration dependencies:
@@ -203,8 +225,8 @@ TODO: This class could be directly generated by the Codegen.
 You must register this class into your JAX-RS configuration file:
 ```xml
          <jaxrs:resourceComparator>
-   			<bean class="your.package.CXFInterfaceComparator"/>
-		</jaxrs:resourceComparator> 
+            <bean class="your.package.CXFInterfaceComparator"/>
+        </jaxrs:resourceComparator>
 ```
 
 This is no longer necessary if you are using CXF >=v3.x
@@ -212,6 +234,8 @@ This is no longer necessary if you are using CXF >=v3.x
 ### Java JAX-RS (Resteasy)
 
 ```
+git clone https://github.com/swagger-api/swagger-codegen
+cd swagger-codegen
 java -jar modules/swagger-codegen-cli/target/swagger-codegen-cli.jar generate \
   -i http://petstore.swagger.io/v2/swagger.json \
   -l jaxrs-resteasy \
@@ -222,6 +246,8 @@ java -jar modules/swagger-codegen-cli/target/swagger-codegen-cli.jar generate \
 Since 2.2.2
 
 ```
+git clone https://github.com/swagger-api/swagger-codegen
+cd swagger-codegen
 java -jar modules/swagger-codegen-cli/target/swagger-codegen-cli.jar generate \
   -i http://petstore.swagger.io/v2/swagger.json \
   -l jaxrs-resteasy-eap \
@@ -235,9 +261,11 @@ The following features are supported using CLI-options:
 * use the Resteasy SwaggerFeature for supplying a generated Swagger contract
 * configuration file for Jboss is included (jboss-web.xml)
 
-### Java JAX-RS (Apache CXF framework on Java EE server supporting CDI)        
+### Java JAX-RS (Apache CXF framework on Java EE server supporting CDI)
 
 ```
+git clone https://github.com/swagger-api/swagger-codegen
+cd swagger-codegen
 java -jar modules/swagger-codegen-cli/target/swagger-codegen-cli.jar generate \
   -i http://petstore.swagger.io/v2/swagger.json \
   -l jaxrs-cxf-cdi \
@@ -247,6 +275,8 @@ java -jar modules/swagger-codegen-cli/target/swagger-codegen-cli.jar generate \
 ### Java Spring MVC
 
 ```
+git clone https://github.com/swagger-api/swagger-codegen
+cd swagger-codegen
 java -jar modules/swagger-codegen-cli/target/swagger-codegen-cli.jar generate \
   -i http://petstore.swagger.io/v2/swagger.json \
   -l spring --library spring-mvc\
@@ -256,30 +286,34 @@ java -jar modules/swagger-codegen-cli/target/swagger-codegen-cli.jar generate \
 ### Java SpringBoot
 `spring` generator uses `SpringBoot` as the default library
 ```
+git clone https://github.com/swagger-api/swagger-codegen
+cd swagger-codegen
 java -jar modules/swagger-codegen-cli/target/swagger-codegen-cli.jar generate \
   -i http://petstore.swagger.io/v2/swagger.json \
   -l spring \
   -o samples/server/petstore/springboot
 ```
 
-You can also set a Json file with basePackage & configPackage properties :  
-Example : 
+You can also set a Json file with basePackage & configPackage properties :
+Example :
 ```
 {
 "basePackage":"io.swagger",
 "configPackage":"io.swagger.config"
 }
 ```
-For use it  add option ```-c myOptions.json```  to the generation command    
+For use it  add option ```-c myOptions.json```  to the generation command
 
 To Use-it :
-in the generated folder try ``` mvn package ``` for build jar.  
-Start your server  ``` java -jar target/swagger-springboot-server-1.0.0.jar ```  
+in the generated folder try ``` mvn package ``` for build jar.
+Start your server  ``` java -jar target/swagger-springboot-server-1.0.0.jar ```
 SpringBoot listening on default port 8080
 
 ### Java Undertow
 
 ```
+git clone https://github.com/swagger-api/swagger-codegen
+cd swagger-codegen
 java -jar modules/swagger-codegen-cli/target/swagger-codegen-cli.jar generate \
   -i http://petstore.swagger.io/v2/swagger.json \
   -l undertow \
@@ -292,6 +326,8 @@ Java Micro Services Framework For Java
 
 MSF4J generator uses java-msf4j as the default library
 ```
+git clone https://github.com/swagger-api/swagger-codegen
+cd swagger-codegen
 java -jar modules/swagger-codegen-cli/target/swagger-codegen-cli.jar generate \
   -i http://petstore.swagger.io/v2/swagger.json \
   -l msf4j \
@@ -315,6 +351,8 @@ curl http://127.0.0.1:8080/pet/12
 ### Haskell Servant
 
 ```
+git clone https://github.com/swagger-api/swagger-codegen
+cd swagger-codegen
 java -jar modules/swagger-codegen-cli/target/swagger-codegen-cli.jar generate \
   -i http://petstore.swagger.io/v2/swagger.json \
   -l haskell-servant \
@@ -324,6 +362,8 @@ java -jar modules/swagger-codegen-cli/target/swagger-codegen-cli.jar generate \
 ### ASP.NET Core 1.0
 
 ```
+git clone https://github.com/swagger-api/swagger-codegen
+cd swagger-codegen
 java -jar modules/swagger-codegen-cli/target/swagger-codegen-cli.jar generate \
   -i http://petstore.swagger.io/v2/swagger.json \
   -l aspnetcore \
