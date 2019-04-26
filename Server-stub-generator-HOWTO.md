@@ -1,3 +1,5 @@
+*** NOTE ***  This Wiki is broken.  The `target` subdirectory is absent.
+
 Here is the documentation to generate a server stub for a couple different frameworks. If you want to contribute to make it better, please click on the "Edit" button to update the documentation.
 
   - [ASP.NET Core 1.0](#aspnet-core-10)
