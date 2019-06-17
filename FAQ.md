@@ -199,6 +199,8 @@ fs.readFile(path.resolve('swagger.yaml'), 'utf8', function (error, yaml) {
 
 Yes, please refer to http://stackoverflow.com/a/6055903/677735
 
+Alternatively, and possibly easier, you can use `ApiClient().setVerifyingSsl(False)`
+
 ## Android
 
 ### How can I generate an Android SDK?
