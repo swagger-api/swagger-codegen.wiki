@@ -1,4 +1,4 @@
-*** NOTE ***  This Wiki is broken.  The `target` subdirectory is absent.
+*** NOTE ***  This Wiki is broken.  The `target` subdirectory is absent. (I think they just missed the `mvn package` command.
 
 Here is the documentation to generate a server stub for a couple different frameworks. If you want to contribute to make it better, please click on the "Edit" button to update the documentation.
 
