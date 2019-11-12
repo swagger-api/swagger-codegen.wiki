@@ -17,7 +17,7 @@ nodejs-server
 objc
 perl
 php
-python
+python (Swagger version 2.X only)
 qt5cpp (C++, https://www.qt.io/)
 ruby
 scala
