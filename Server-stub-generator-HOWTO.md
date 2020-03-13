@@ -1,5 +1,3 @@
-*** NOTE ***  This Wiki is broken.  The `target` subdirectory is absent. (I think they just missed the `mvn package` command.
-
 Here is the documentation to generate a server stub for a couple different frameworks. If you want to contribute to make it better, please click on the "Edit" button to update the documentation.
 
   - [ASP.NET Core 1.0](#aspnet-core-10)
@@ -35,6 +33,7 @@ Here is the documentation to generate a server stub for a couple different frame
 ```
 git clone https://github.com/swagger-api/swagger-codegen
 cd swagger-codegen
+mvn clean package
 java -jar modules/swagger-codegen-cli/target/swagger-codegen-cli.jar generate \
   -i http://petstore.swagger.io/v2/swagger.json \
   -l erlang-server \
@@ -108,6 +107,7 @@ java -jar modules/swagger-codegen-cli/target/swagger-codegen-cli.jar generate \
 ```
 git clone https://github.com/swagger-api/swagger-codegen
 cd swagger-codegen
+mvn clean package
 java -jar modules/swagger-codegen-cli/target/swagger-codegen-cli.jar generate \
   -i http://petstore.swagger.io/v2/swagger.json \
   -l python-flask \
@@ -119,6 +119,7 @@ java -jar modules/swagger-codegen-cli/target/swagger-codegen-cli.jar generate \
 ```
 git clone https://github.com/swagger-api/swagger-codegen
 cd swagger-codegen
+mvn clean package
 java -jar modules/swagger-codegen-cli/target/swagger-codegen-cli.jar generate \
   -i http://petstore.swagger.io/v2/swagger.json \
   -l python-flask \
@@ -131,6 +132,7 @@ java -jar modules/swagger-codegen-cli/target/swagger-codegen-cli.jar generate \
 ```
 git clone https://github.com/swagger-api/swagger-codegen
 cd swagger-codegen
+mvn clean package
 java -jar modules/swagger-codegen-cli/target/swagger-codegen-cli.jar generate \
   -i http://petstore.swagger.io/v2/swagger.json \
   -l rails5 \
@@ -142,6 +144,7 @@ java -jar modules/swagger-codegen-cli/target/swagger-codegen-cli.jar generate \
 ```
 git clone https://github.com/swagger-api/swagger-codegen
 cd swagger-codegen
+mvn clean package
 java -jar modules/swagger-codegen-cli/target/swagger-codegen-cli.jar generate \
   -i http://petstore.swagger.io/v2/swagger.json \
   -l sinatra \
@@ -152,6 +155,7 @@ java -jar modules/swagger-codegen-cli/target/swagger-codegen-cli.jar generate \
 ```
 git clone https://github.com/swagger-api/swagger-codegen
 cd swagger-codegen
+mvn clean package
 java -jar modules/swagger-codegen-cli/target/swagger-codegen-cli.jar generate \
   -i http://petstore.swagger.io/v2/swagger.json \
   -l scalatra \
@@ -162,6 +166,7 @@ java -jar modules/swagger-codegen-cli/target/swagger-codegen-cli.jar generate \
 ```
 git clone https://github.com/swagger-api/swagger-codegen
 cd swagger-codegen
+mvn clean package
 java -jar modules/swagger-codegen-cli/target/swagger-codegen-cli.jar generate \
   -i http://petstore.swagger.io/v2/swagger.json \
   -l jaxrs-spec \
@@ -173,6 +178,7 @@ The default use Jersey 2.x
 ```
 git clone https://github.com/swagger-api/swagger-codegen
 cd swagger-codegen
+mvn clean package
 java -jar modules/swagger-codegen-cli/target/swagger-codegen-cli.jar generate \
   -i http://petstore.swagger.io/v2/swagger.json \
   -l jaxrs \
@@ -183,6 +189,7 @@ To use Jersey 1.x:
 ```
 git clone https://github.com/swagger-api/swagger-codegen
 cd swagger-codegen
+mvn clean package
 java -jar modules/swagger-codegen-cli/target/swagger-codegen-cli.jar generate \
   -i http://petstore.swagger.io/v2/swagger.json \
   -l jaxrs --library=jersey1 \
@@ -194,6 +201,7 @@ java -jar modules/swagger-codegen-cli/target/swagger-codegen-cli.jar generate \
 ```
 git clone https://github.com/swagger-api/swagger-codegen
 cd swagger-codegen
+mvn clean package
 java -jar modules/swagger-codegen-cli/target/swagger-codegen-cli.jar generate \
   -i http://petstore.swagger.io/v2/swagger.json \
   -l jaxrs-cxf \
