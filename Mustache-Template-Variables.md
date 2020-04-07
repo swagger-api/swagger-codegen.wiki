@@ -129,6 +129,7 @@ Here is part of the result
       "queryParams" : [ ],
       "headerParams" : [ ],
       "formParams" : [ ],
+      "requiredParams": [ ],
       "tags" : [ "User" ],
       "responses" : [ {
         "headers" : [ ],
