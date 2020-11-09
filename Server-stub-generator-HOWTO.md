@@ -35,7 +35,7 @@ git clone https://github.com/swagger-api/swagger-codegen
 cd swagger-codegen
 mvn clean package
 java -jar modules/swagger-codegen-cli/target/swagger-codegen-cli.jar generate \
-  -i http://petstore.swagger.io/v2/swagger.json \
+  -i https://petstore.swagger.io/v2/swagger.json \
   -l erlang-server \
   -o samples/server/petstore/erlang
 ```
@@ -47,7 +47,7 @@ git clone https://github.com/swagger-api/swagger-codegen
 cd swagger-codegen
 mvn clean package
 java -jar modules/swagger-codegen-cli/target/swagger-codegen-cli.jar generate \
-  -i http://petstore.swagger.io/v2/swagger.json \
+  -i https://petstore.swagger.io/v2/swagger.json \
   -l nodejs-server \
   -o samples/server/petstore/nodejs
 ```
@@ -59,7 +59,7 @@ git clone https://github.com/swagger-api/swagger-codegen
 cd swagger-codegen
 mvn clean package
 java -jar modules/swagger-codegen-cli/target/swagger-codegen-cli.jar generate \
-  -i http://petstore.swagger.io/v2/swagger.json \
+  -i https://petstore.swagger.io/v2/swagger.json \
   -l nodejs-server --additional-properties=googleCloudFunctions=true \
   -o samples/server/petstore/nodejs-google-cloud-function
 ```
@@ -73,7 +73,7 @@ git clone https://github.com/swagger-api/swagger-codegen
 cd swagger-codegen
 mvn clean package
 java -jar modules/swagger-codegen-cli/target/swagger-codegen-cli.jar generate \
-  -i http://petstore.swagger.io/v2/swagger.json \
+  -i https://petstore.swagger.io/v2/swagger.json \
   -l lumen \
   -o samples/server/petstore/lumen
 ```
@@ -85,7 +85,7 @@ git clone https://github.com/swagger-api/swagger-codegen
 cd swagger-codegen
 mvn clean package
 java -jar modules/swagger-codegen-cli/target/swagger-codegen-cli.jar generate \
-  -i http://petstore.swagger.io/v2/swagger.json \
+  -i https://petstore.swagger.io/v2/swagger.json \
   -l slim \
   -o samples/server/petstore/slim
 ```
@@ -97,7 +97,7 @@ git clone https://github.com/swagger-api/swagger-codegen
 cd swagger-codegen
 mvn clean package
 java -jar modules/swagger-codegen-cli/target/swagger-codegen-cli.jar generate \
-  -i http://petstore.swagger.io/v2/swagger.json \
+  -i https://petstore.swagger.io/v2/swagger.json \
   -l php-silex \
   -o samples/server/petstore/silex
 ```
@@ -109,7 +109,7 @@ git clone https://github.com/swagger-api/swagger-codegen
 cd swagger-codegen
 mvn clean package
 java -jar modules/swagger-codegen-cli/target/swagger-codegen-cli.jar generate \
-  -i http://petstore.swagger.io/v2/swagger.json \
+  -i https://petstore.swagger.io/v2/swagger.json \
   -l python-flask \
   -o samples/server/petstore/flaskConnexion
 ```
@@ -121,7 +121,7 @@ git clone https://github.com/swagger-api/swagger-codegen
 cd swagger-codegen
 mvn clean package
 java -jar modules/swagger-codegen-cli/target/swagger-codegen-cli.jar generate \
-  -i http://petstore.swagger.io/v2/swagger.json \
+  -i https://petstore.swagger.io/v2/swagger.json \
   -l python-flask \
   -o samples/server/petstore/flaskConnexion-python2 \
   -D supportPython2=true
@@ -134,7 +134,7 @@ git clone https://github.com/swagger-api/swagger-codegen
 cd swagger-codegen
 mvn clean package
 java -jar modules/swagger-codegen-cli/target/swagger-codegen-cli.jar generate \
-  -i http://petstore.swagger.io/v2/swagger.json \
+  -i https://petstore.swagger.io/v2/swagger.json \
   -l rails5 \
   -o samples/server/petstore/rails5
 ```
@@ -146,7 +146,7 @@ git clone https://github.com/swagger-api/swagger-codegen
 cd swagger-codegen
 mvn clean package
 java -jar modules/swagger-codegen-cli/target/swagger-codegen-cli.jar generate \
-  -i http://petstore.swagger.io/v2/swagger.json \
+  -i https://petstore.swagger.io/v2/swagger.json \
   -l sinatra \
   -o samples/server/petstore/sinatra
 ```
@@ -157,7 +157,7 @@ git clone https://github.com/swagger-api/swagger-codegen
 cd swagger-codegen
 mvn clean package
 java -jar modules/swagger-codegen-cli/target/swagger-codegen-cli.jar generate \
-  -i http://petstore.swagger.io/v2/swagger.json \
+  -i https://petstore.swagger.io/v2/swagger.json \
   -l scalatra \
   -o samples/server/petstore/scalatra
 ```
@@ -168,7 +168,7 @@ git clone https://github.com/swagger-api/swagger-codegen
 cd swagger-codegen
 mvn clean package
 java -jar modules/swagger-codegen-cli/target/swagger-codegen-cli.jar generate \
-  -i http://petstore.swagger.io/v2/swagger.json \
+  -i https://petstore.swagger.io/v2/swagger.json \
   -l jaxrs-spec \
   -o samples/server/petstore/jaxrs-spec
 ```
@@ -180,7 +180,7 @@ git clone https://github.com/swagger-api/swagger-codegen
 cd swagger-codegen
 mvn clean package
 java -jar modules/swagger-codegen-cli/target/swagger-codegen-cli.jar generate \
-  -i http://petstore.swagger.io/v2/swagger.json \
+  -i https://petstore.swagger.io/v2/swagger.json \
   -l jaxrs \
   -o samples/server/petstore/jaxrs/jersey2
 ```
@@ -191,7 +191,7 @@ git clone https://github.com/swagger-api/swagger-codegen
 cd swagger-codegen
 mvn clean package
 java -jar modules/swagger-codegen-cli/target/swagger-codegen-cli.jar generate \
-  -i http://petstore.swagger.io/v2/swagger.json \
+  -i https://petstore.swagger.io/v2/swagger.json \
   -l jaxrs --library=jersey1 \
   -o samples/server/petstore/jaxrs/jersey1
 ```
@@ -203,7 +203,7 @@ git clone https://github.com/swagger-api/swagger-codegen
 cd swagger-codegen
 mvn clean package
 java -jar modules/swagger-codegen-cli/target/swagger-codegen-cli.jar generate \
-  -i http://petstore.swagger.io/v2/swagger.json \
+  -i https://petstore.swagger.io/v2/swagger.json \
   -l jaxrs-cxf \
   -o samples/server/petstore/jaxrs-cxf
 ```
@@ -247,7 +247,7 @@ This is no longer necessary if you are using CXF >=v3.x
 git clone https://github.com/swagger-api/swagger-codegen
 cd swagger-codegen
 java -jar modules/swagger-codegen-cli/target/swagger-codegen-cli.jar generate \
-  -i http://petstore.swagger.io/v2/swagger.json \
+  -i https://petstore.swagger.io/v2/swagger.json \
   -l jaxrs-resteasy \
   -o samples/server/petstore/jaxrs-resteasy/default
 ```
@@ -259,7 +259,7 @@ Since 2.2.2
 git clone https://github.com/swagger-api/swagger-codegen
 cd swagger-codegen
 java -jar modules/swagger-codegen-cli/target/swagger-codegen-cli.jar generate \
-  -i http://petstore.swagger.io/v2/swagger.json \
+  -i https://petstore.swagger.io/v2/swagger.json \
   -l jaxrs-resteasy-eap \
   -o samples/server/petstore/jaxrs-resteasy/eap
 ```
@@ -277,7 +277,7 @@ The following features are supported using CLI-options:
 git clone https://github.com/swagger-api/swagger-codegen
 cd swagger-codegen
 java -jar modules/swagger-codegen-cli/target/swagger-codegen-cli.jar generate \
-  -i http://petstore.swagger.io/v2/swagger.json \
+  -i https://petstore.swagger.io/v2/swagger.json \
   -l jaxrs-cxf-cdi \
   -o samples/server/petstore/jaxrs-cxf-cdi
 ```
@@ -288,7 +288,7 @@ java -jar modules/swagger-codegen-cli/target/swagger-codegen-cli.jar generate \
 git clone https://github.com/swagger-api/swagger-codegen
 cd swagger-codegen
 java -jar modules/swagger-codegen-cli/target/swagger-codegen-cli.jar generate \
-  -i http://petstore.swagger.io/v2/swagger.json \
+  -i https://petstore.swagger.io/v2/swagger.json \
   -l spring --library spring-mvc\
   -o samples/server/petstore/spring-mvc
 ```
@@ -299,7 +299,7 @@ java -jar modules/swagger-codegen-cli/target/swagger-codegen-cli.jar generate \
 git clone https://github.com/swagger-api/swagger-codegen
 cd swagger-codegen
 java -jar modules/swagger-codegen-cli/target/swagger-codegen-cli.jar generate \
-  -i http://petstore.swagger.io/v2/swagger.json \
+  -i https://petstore.swagger.io/v2/swagger.json \
   -l spring \
   -o samples/server/petstore/springboot
 ```
@@ -325,7 +325,7 @@ SpringBoot listening on default port 8080
 git clone https://github.com/swagger-api/swagger-codegen
 cd swagger-codegen
 java -jar modules/swagger-codegen-cli/target/swagger-codegen-cli.jar generate \
-  -i http://petstore.swagger.io/v2/swagger.json \
+  -i https://petstore.swagger.io/v2/swagger.json \
   -l undertow \
   -o samples/server/petstore/undertow
 ```
@@ -339,7 +339,7 @@ MSF4J generator uses java-msf4j as the default library
 git clone https://github.com/swagger-api/swagger-codegen
 cd swagger-codegen
 java -jar modules/swagger-codegen-cli/target/swagger-codegen-cli.jar generate \
-  -i http://petstore.swagger.io/v2/swagger.json \
+  -i https://petstore.swagger.io/v2/swagger.json \
   -l msf4j \
   -o samples/server/petstore/msf4j
 ```
@@ -364,7 +364,7 @@ curl http://127.0.0.1:8080/pet/12
 git clone https://github.com/swagger-api/swagger-codegen
 cd swagger-codegen
 java -jar modules/swagger-codegen-cli/target/swagger-codegen-cli.jar generate \
-  -i http://petstore.swagger.io/v2/swagger.json \
+  -i https://petstore.swagger.io/v2/swagger.json \
   -l haskell-servant \
   -o samples/server/petstore/haskell-servant
 ```
@@ -375,7 +375,7 @@ java -jar modules/swagger-codegen-cli/target/swagger-codegen-cli.jar generate \
 git clone https://github.com/swagger-api/swagger-codegen
 cd swagger-codegen
 java -jar modules/swagger-codegen-cli/target/swagger-codegen-cli.jar generate \
-  -i http://petstore.swagger.io/v2/swagger.json \
+  -i https://petstore.swagger.io/v2/swagger.json \
   -l aspnetcore \
   -o samples/server/petstore/aspnet5
 ```
@@ -393,7 +393,7 @@ git clone https://github.com/swagger-api/swagger-codegen
 cd swagger-codegen
 mvn clean package
 java -jar modules/swagger-codegen-cli/target/swagger-codegen-cli.jar generate \
-  -i http://petstore.swagger.io/v2/swagger.json \
+  -i https://petstore.swagger.io/v2/swagger.json \
   -l go-server \
   -o samples/server/petstore/go-server
 ```
@@ -404,7 +404,7 @@ git clone https://github.com/swagger-api/swagger-codegen
 cd swagger-codegen
 mvn clean package
 java -jar modules/swagger-codegen-cli/target/swagger-codegen-cli.jar generate \
-  -i http://petstore.swagger.io/v2/swagger.json \
+  -i https://petstore.swagger.io/v2/swagger.json \
   -l nancyfx \
   -o samples/server/petstore/nancyfx
 ```
